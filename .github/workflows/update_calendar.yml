@@ -2,8 +2,8 @@ name: Update Compressed Calendar
 
 on:
   schedule:
-    - cron: '0 4 * * *' # Läuft jeden Tag automatisch um 4:00 Uhr morgens
-  workflow_dispatch: # Erlaubt manuellen Start im GitHub Dashboard
+    - cron: '0 4 * * *'
+  workflow_dispatch:
 
 jobs:
   build:
@@ -25,7 +25,7 @@ jobs:
       - name: Run script
         env:
           UNI_ICS_URL: ${{ secrets.UNI_ICS_URL }}
-        python process_calendar.py
+        run: python process_calendar.py
 
       - name: Commit and push if changed
         run: |
