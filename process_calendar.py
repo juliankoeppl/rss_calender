@@ -77,26 +77,27 @@ def download_and_process_ics(url):
         
         summary = f"Uni-Tag: {event_count} Termin(e) ({titles})"
         
-# Notizen für den Tag zusammenbauen in deinem gewünschten Format
+# Notizen im gewünschten Format aufbauen
         desc_lines = []
         for e in events:
-            # Zeile 1: Uhrzeit mit "Uhr" dahinter
-            time_str = f"- {e['start']} - {e['end']} Uhr"
-            desc_lines.append(time_str)
+            # 1. Name des Eintrags ganz oben
+            desc_lines.append(e['title'])
             
-            # Zeile 2 & 3: Titel und Ort (jeweils mit Einrückung vorne)
-            desc_lines.append(f"  {e['title']}")
+            # 2. Uhrzeit direkt darunter mit Strich
+            desc_lines.append(f"│ {e['start']} - {e['end']} Uhr")
+            
+            # 3. Ort ohne "Ort:"-Zusatz
             if e['location']:
-                desc_lines.append(f"  {e['location']}")
-            
-            # Zeile 4: Original-Info/Notiz (falls vorhanden)
+                desc_lines.append(f"│ {e['location']}")
+                
+            # 4. Info/Beschreibung mit Einrückung
             if e['description'].strip():
-                cleaned_desc = e['description'].strip()
-                desc_lines.append(f"    ↳ Info: {cleaned_desc}")
-            
-            desc_lines.append("") # Leerzeile zwischen den Terminen        
-        full_description = "\n".join(desc_lines)
+                cleaned_desc = e['description'].strip().replace('\n', '\n│   ')
+                desc_lines.append(f"└ Info: {cleaned_desc}")
+                
+            desc_lines.append("")
         
+        full_description = "\n".join(desc_lines)        
         # Event mit exakter Start- und Endzeit des Tages erstellen
         event = Event()
         event.add('summary', summary)
