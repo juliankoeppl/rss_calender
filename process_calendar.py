@@ -4,14 +4,12 @@ import os
 import requests
 from icalendar import Calendar, Event
 
-# Die URL wird sicher aus den GitHub Secrets geladen
 ICS_URL = os.environ.get("UNI_ICS_URL")
 
 def download_and_process_ics(url):
     if not url:
         raise ValueError("Keine Uni-ICS-URL gefunden!")
     
-    # webcal:// in https:// umwandeln, falls nötig
     if url.startswith("webcal://"):
         url = "https://" + url[9:]
     
@@ -21,7 +19,6 @@ def download_and_process_ics(url):
     cal_in = Calendar.from_ical(response.content)
     days_events = defaultdict(list)
     
-    # Alle Termine durchgehen und nach Datum gruppieren
     for component in cal_in.walk():
         if component.name == "VEVENT":
             dtstart = component.get('dtstart')
@@ -29,67 +26,83 @@ def download_and_process_ics(url):
                 continue
             
             start_dt = dtstart.dt
-            if isinstance(start_dt, datetime):
-                event_date = start_dt.date()
-                start_time_str = start_dt.strftime("%H:%M")
-            else:
-                event_date = start_dt
-                start_time_str = "Ganztägig"
+            # Wir ignorieren rein ganztägige Einzeltermine im Original-Feed, falls es welche gibt
+            if not isinstance(start_dt, datetime):
+                continue
+                
+            event_date = start_dt.date()
+            start_time_str = start_dt.strftime("%H:%M")
             
             dtend = component.get('dtend')
-            end_time_str = ""
-            if dtend and isinstance(dtend.dt, datetime):
-                end_time_str = dtend.dt.strftime("%H:%M")
+            end_dt = dtend.dt if dtend else start_dt
+            if not isinstance(end_dt, datetime):
+                end_dt = start_dt # Fallback
+                
+            end_time_str = end_dt.strftime("%H:%M")
             
             summary = str(component.get('summary', 'Kein Titel'))
             location = str(component.get('location', ''))
+            description = str(component.get('description', ''))
             
             days_events[event_date].append({
+                'start_dt': start_dt,
+                'end_dt': end_dt,
                 'start': start_time_str,
                 'end': end_time_str,
                 'title': summary,
-                'location': location
+                'location': location,
+                'description': description
             })
 
-    # Neuen, komprimierten Kalender erstellen
     cal_out = Calendar()
     cal_out.add('prodid', '-//Uni Kalender Komprimierer//DE')
     cal_out.add('version', '2.0')
     
     for ev_date, events in sorted(days_events.items()):
-        # Termine des Tages nach Startzeit sortieren
-        events = sorted(events, key=lambda x: x['start'])
+        # Termine nach Startzeit sortieren
+        events = sorted(events, key=lambda x: x['start_dt'])
+        
+        # Frühester Start und spätester Endzeitpunkt des Tages
+        day_start_dt = events[0]['start_dt']
+        day_end_dt = max(e['end_dt'] for e in events)
+        
+        # Falls Start- und Endzeit identisch sind, geben wir dem Block standardmäßig 1 Stunde Dauer
+        if day_start_dt == day_end_dt:
+            day_end_dt = day_start_dt + timedelta(hours=1)
         
         event_count = len(events)
-        titles = ", ".join(dict.fromkeys(e['title'] for e in events)) # Duplikate im Titel vermeiden
+        titles = ", ".join(dict.fromkeys(e['title'] for e in events))
         if len(titles) > 60:
             titles = titles[:57] + "..."
         
         summary = f"Uni-Tag: {event_count} Termin(e) ({titles})"
         
-        # Notizen (Beschreibung) für den Tag zusammenbauen
+        # Notizen für den Tag zusammenbauen inklusive der Original-Notizen
         desc_lines = ["Übersicht der heutigen Uni-Termine:\n"]
         for e in events:
-            time_str = f"{e['start']}"
-            if e['end']:
-                time_str += f" - {e['end']}"
+            time_str = f"{e['start']} - {e['end']}"
             line = f"• {time_str}: {e['title']}"
             if e['location']:
                 line += f" (Ort: {e['location']})"
             desc_lines.append(line)
+            
+            if e['description'].strip():
+                cleaned_desc = e['description'].strip()
+                desc_lines.append(f"  ↳ Info: {cleaned_desc}")
+            
+            desc_lines.append("")
         
         full_description = "\n".join(desc_lines)
         
-        # Ganztägiges Event für den Tag anlegen, das alle Details im Text trägt
+        # Event mit exakter Start- und Endzeit des Tages erstellen
         event = Event()
         event.add('summary', summary)
-        event.add('dtstart', ev_date)
-        event.add('dtend', ev_date + timedelta(days=1)) # iCal Ganztages-Enddatum ist der Folgetag
+        event.add('dtstart', day_start_dt)
+        event.add('dtend', day_end_dt)
         event.add('description', full_description)
         
         cal_out.add_component(event)
         
-    # Neue ICS-Datei speichern
     with open('compressed_uni.ics', 'wb') as f:
         f.write(cal_out.to_ical())
 
