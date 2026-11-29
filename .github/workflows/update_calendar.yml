@@ -2,9 +2,9 @@ name: Update Compressed Calendar
 
 on:
   schedule:
-    - cron: '0 4 * * *'
+    - cron: '0 */6 * * *' # Läuft ab jetzt alle 6 Stunden
   workflow_dispatch:
-
+  
 jobs:
   build:
     runs-on: ubuntu-latest
