@@ -6,987 +6,955 @@ SUMMARY:Uni-Tag: 3 Termin(e) (O-Ton 01 KK\, Franck\, Schulproduktion 01 KK
  \, Macher)
 DTSTART:20261002T070000Z
 DTEND:20261002T130000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 10:00: O-T
- on 01 KK\, Franck (Ort: Kleines Studio - Filmstudio (AW GEG09))\n  ↳ Inf
- o: fix\; Abhaltung\;\n\n• 11:00 - 12:00: Schulproduktion 01 KK\, Macher 
- (Ort: Kleines Studio - Filmstudio (AW GEG09))\n  ↳ Info: fix\; Abhaltung
- \; gemeinsame Aufgabenstelltung mit Regie/Cinematography/Montage/Ton/Buch/
- Produktion\n\n• 12:00 - 13:00: Schulproduktion 01 KK\, Macher (Ort: Klei
- nes Studio - Filmstudio (AW GEG09))\n  ↳ Info: fix\; Abhaltung\; Info ü
- ber Termine im Semester\n
+DESCRIPTION:- 07:00 - 10:00 Uhr\n  O-Ton 01 KK\, Franck\n  Kleines Studio 
+ - Filmstudio (AW GEG09)\n    ↳ Info: fix\; Abhaltung\;\n\n- 11:00 - 12:0
+ 0 Uhr\n  Schulproduktion 01 KK\, Macher\n  Kleines Studio - Filmstudio (AW
+  GEG09)\n    ↳ Info: fix\; Abhaltung\; gemeinsame Aufgabenstelltung mit 
+ Regie/Cinematography/Montage/Ton/Buch/Produktion\n\n- 12:00 - 13:00 Uhr\n 
+  Schulproduktion 01 KK\, Macher\n  Kleines Studio - Filmstudio (AW GEG09)
+ \n    ↳ Info: fix\; Abhaltung\; Info über Termine im Semester\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Bildgestaltung 01 KG\, Benesch\, Cinematogra
  phy (BA)\, Semes...)
 DTSTART:20261005T070000Z
 DTEND:20261005T150000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 09:00: Bil
- dgestaltung 01 KG\, Benesch (Ort: Kodak-Kino - Filmstudio (AW G0114))\n  
- ↳ Info: fix\; Abhaltung\;\n\n• 09:00 - 11:00: Cinematography (BA)\, Se
- mesterstufe 01 KK\, Benesch (Ort: Kodak-Kino - Filmstudio (AW G0114))\n  
- ↳ Info: fix\; Abhaltung\;\n\n• 12:00 - 15:00: Grundlagen der Kameratec
- hnik 01 KG\, Pieta Jorge (Ort: Kodak-Kino - Filmstudio (AW G0114))\n  ↳ 
- Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 07:00 - 09:00 Uhr\n  Bildgestaltung 01 KG\, Benesch\n  Kodak
+ -Kino - Filmstudio (AW G0114)\n    ↳ Info: fix\; Abhaltung\;\n\n- 09:00 
+ - 11:00 Uhr\n  Cinematography (BA)\, Semesterstufe 01 KK\, Benesch\n  Koda
+ k-Kino - Filmstudio (AW G0114)\n    ↳ Info: fix\; Abhaltung\;\n\n- 12:00
+  - 15:00 Uhr\n  Grundlagen der Kameratechnik 01 KG\, Pieta Jorge\n  Kodak-
+ Kino - Filmstudio (AW G0114)\n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 1 Termin(e) (Regie (BA)\, Semesterstufe 01 KK\, Albert)
 DTSTART:20261006T080000Z
 DTEND:20261006T110000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:00 - 11:00: Reg
- ie (BA)\, Semesterstufe 01 KK\, Albert (Ort: Arthouse-Kino (AW VEG06))\n  
- ↳ Info: fix\; Abhaltung\; Unterricht mit Fred Kelemen\n
+DESCRIPTION:- 08:00 - 11:00 Uhr\n  Regie (BA)\, Semesterstufe 01 KK\, Albe
+ rt\n  Arthouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung\; Unterricht
+  mit Fred Kelemen\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Gestaltungskriterien der Regiearbeit 01 SU\,
   Canaval\, Regi...)
 DTSTART:20261007T070000Z
 DTEND:20261007T160000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 11:00: Ges
- taltungskriterien der Regiearbeit 01 SU\, Canaval (Ort: Arthouse-Kino (AW 
- VEG06))\n  ↳ Info: fix\; Abhaltung\;\n\n• 12:00 - 16:00: Regieseminar 
- 01 SU\, Hitz (Ort: Arthouse-Kino (AW VEG06))\n  ↳ Info: fix\; Abhaltung
- \;\n
+DESCRIPTION:- 07:00 - 11:00 Uhr\n  Gestaltungskriterien der Regiearbeit 01
+  SU\, Canaval\n  Arthouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung\;
+ \n\n- 12:00 - 16:00 Uhr\n  Regieseminar 01 SU\, Hitz\n  Arthouse-Kino (AW 
+ VEG06)\n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Grundlagen der Filmtongestaltung 01 SU\, Mos
  ser\, Grundlage...)
 DTSTART:20261008T073000Z
 DTEND:20261008T153000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:30 - 11:00: Gru
- ndlagen der Filmtongestaltung 01 SU\, Mosser (Ort: Arthouse-Kino (AW VEG06
- ))\n  ↳ Info: fix\; Abhaltung\;\n\n• 12:00 - 15:30: Grundlagen filmisc
- hen Erzählens 01 SE\, Pretterhofer (Ort: Arthouse-Kino (AW VEG06))\n  ↳
-  Info: fix\; Abhaltung\; Kati Resetarits\n
+DESCRIPTION:- 07:30 - 11:00 Uhr\n  Grundlagen der Filmtongestaltung 01 SU
+ \, Mosser\n  Arthouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung\;\n\n
+ - 12:00 - 15:30 Uhr\n  Grundlagen filmischen Erzählens 01 SE\, Pretterhof
+ er\n  Arthouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung\; Kati Reset
+ arits\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Grundlagen der Produktion 01 SU\, Kitzberger
   u Pichler\, Sc...)
 DTSTART:20261009T073000Z
 DTEND:20261009T140000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:30 - 11:00: Gru
- ndlagen der Produktion 01 SU\, Kitzberger u Pichler (Ort: Seminarraum 1 (A
- W VZG24))\n  ↳ Info: fix\; Abhaltung\;\n\n• 12:00 - 14:00: Schulproduk
- tion 01 KK\, Macher (Ort: Seminarraum 1 (AW VZG24))\n  ↳ Info: fix\; Abh
- altung\; "Marktplatz" Ressourcen kennenlernen\, Einteilung\n
+DESCRIPTION:- 07:30 - 11:00 Uhr\n  Grundlagen der Produktion 01 SU\, Kitzb
+ erger u Pichler\n  Seminarraum 1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung
+ \;\n\n- 12:00 - 14:00 Uhr\n  Schulproduktion 01 KK\, Macher\n  Seminarraum
+  1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung\; "Marktplatz" Ressourcen ken
+ nenlernen\, Einteilung\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Bildgestaltung 01 KG\, Benesch\, Cinematogra
  phy (BA)\, Semes...)
 DTSTART:20261012T070000Z
 DTEND:20261012T150000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 09:00: Bil
- dgestaltung 01 KG\, Benesch (Ort: Kleines Studio - Filmstudio (AW GEG09))
- \n  ↳ Info: fix\; Abhaltung\;\n\n• 09:00 - 11:00: Cinematography (BA)
- \, Semesterstufe 01 KK\, Benesch (Ort: Kleines Studio - Filmstudio (AW GEG
- 09))\n  ↳ Info: fix\; Abhaltung\;\n\n• 12:00 - 15:00: Grundlagen der K
- ameratechnik 01 KG\, Pieta Jorge (Ort: Kleines Studio - Filmstudio (AW GEG
- 09))\n  ↳ Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 07:00 - 09:00 Uhr\n  Bildgestaltung 01 KG\, Benesch\n  Klein
+ es Studio - Filmstudio (AW GEG09)\n    ↳ Info: fix\; Abhaltung\;\n\n- 09
+ :00 - 11:00 Uhr\n  Cinematography (BA)\, Semesterstufe 01 KK\, Benesch\n  
+ Kleines Studio - Filmstudio (AW GEG09)\n    ↳ Info: fix\; Abhaltung\;\n
+ \n- 12:00 - 15:00 Uhr\n  Grundlagen der Kameratechnik 01 KG\, Pieta Jorge
+ \n  Kleines Studio - Filmstudio (AW GEG09)\n    ↳ Info: fix\; Abhaltung
+ \;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Bildgestaltung 01 KG\, Benesch\, Cinematogra
  phy (BA)\, Semes...)
 DTSTART:20261013T070000Z
 DTEND:20261013T150000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 09:00: Bil
- dgestaltung 01 KG\, Benesch (Ort: Kodak-Kino - Filmstudio (AW G0114))\n  
- ↳ Info: fix\; Abhaltung\;\n\n• 09:00 - 11:00: Cinematography (BA)\, Se
- mesterstufe 01 KK\, Benesch (Ort: Kodak-Kino - Filmstudio (AW G0114))\n  
- ↳ Info: fix\; Abhaltung\;\n\n• 12:00 - 15:00: Grundlagen der Kameratec
- hnik 01 KG\, Pieta Jorge (Ort: Kodak-Kino - Filmstudio (AW G0114))\n  ↳ 
- Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 07:00 - 09:00 Uhr\n  Bildgestaltung 01 KG\, Benesch\n  Kodak
+ -Kino - Filmstudio (AW G0114)\n    ↳ Info: fix\; Abhaltung\;\n\n- 09:00 
+ - 11:00 Uhr\n  Cinematography (BA)\, Semesterstufe 01 KK\, Benesch\n  Koda
+ k-Kino - Filmstudio (AW G0114)\n    ↳ Info: fix\; Abhaltung\;\n\n- 12:00
+  - 15:00 Uhr\n  Grundlagen der Kameratechnik 01 KG\, Pieta Jorge\n  Kodak-
+ Kino - Filmstudio (AW G0114)\n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Grundlagen filmischen Erzählens 01 SE\, Pre
  tterhofer\, Mont...)
 DTSTART:20261014T073000Z
 DTEND:20261014T150000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:30 - 11:00: Gru
- ndlagen filmischen Erzählens 01 SE\, Pretterhofer (Ort: Arthouse-Kino (AW
-  VEG06))\n  ↳ Info: fix\; Abhaltung\; Kati Resetarits\n\n• 12:00 - 15:
- 00: Montage (BA)\, Semesterstufe 01 KK\, Palm (Ort: Arthouse-Kino (AW VEG0
- 6))\n  ↳ Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 07:30 - 11:00 Uhr\n  Grundlagen filmischen Erzählens 01 SE
+ \, Pretterhofer\n  Arthouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung
+ \; Kati Resetarits\n\n- 12:00 - 15:00 Uhr\n  Montage (BA)\, Semesterstufe 
+ 01 KK\, Palm\n  Arthouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung\;
+ \n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Grundlagen der Montage 01 SE\, Palm\, Grundl
  agen Digitale F...)
 DTSTART:20261015T080000Z
 DTEND:20261015T170000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:00 - 11:30: Gru
- ndlagen der Montage 01 SE\, Palm (Ort: Seminarraum 1 (AW VZG24))\n  ↳ In
- fo: fix\; Abhaltung\;\n\n• 12:00 - 14:00: Grundlagen Digitale Film- und 
- Medientechnik 01 SU\, Kunz (Ort: Seminarraum 1 (AW VZG24))\n  ↳ Info: fi
- x\; Abhaltung\;\n\n• 14:00 - 17:00: O-Ton 01 KK\, Franck (Ort: Kodak-Kin
- o - Filmstudio (AW G0114))\n  ↳ Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 08:00 - 11:30 Uhr\n  Grundlagen der Montage 01 SE\, Palm\n  
+ Seminarraum 1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung\;\n\n- 12:00 - 14:
+ 00 Uhr\n  Grundlagen Digitale Film- und Medientechnik 01 SU\, Kunz\n  Semi
+ narraum 1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung\;\n\n- 14:00 - 17:00 U
+ hr\n  O-Ton 01 KK\, Franck\n  Kodak-Kino - Filmstudio (AW G0114)\n    ↳ 
+ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Grundlagen der Produktion 01 SU\, Kitzberger
   u Pichler\, Sc...)
 DTSTART:20261016T073000Z
 DTEND:20261016T130000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:30 - 10:00: Gru
- ndlagen der Produktion 01 SU\, Kitzberger u Pichler (Ort: Seminarraum 1 (A
- W VZG24))\n  ↳ Info: fix\; Abhaltung\;\n\n• 11:00 - 12:00: Schulproduk
- tion 01 KK\, Macher (Ort: Seminarraum 1 (AW VZG24))\n  ↳ Info: fix\; Abh
- altung\; Einteilung Teams\n\n• 12:00 - 13:00: Schulproduktion 01 KK\, Ma
- cher (Ort: Seminarraum 1 (AW VZG24))\n  ↳ Info: fix\; Abhaltung\; Grundl
- age Dispo\ngemeinsames Erstellen\n
+DESCRIPTION:- 07:30 - 10:00 Uhr\n  Grundlagen der Produktion 01 SU\, Kitzb
+ erger u Pichler\n  Seminarraum 1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung
+ \;\n\n- 11:00 - 12:00 Uhr\n  Schulproduktion 01 KK\, Macher\n  Seminarraum
+  1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung\; Einteilung Teams\n\n- 12:00
+  - 13:00 Uhr\n  Schulproduktion 01 KK\, Macher\n  Seminarraum 1 (AW VZG24)
+ \n    ↳ Info: fix\; Abhaltung\; Grundlage Dispo\ngemeinsames Erstellen\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 1 Termin(e) (Grundlagen der Kameratechnik 01 KG\, Pieta J
  orge)
 DTSTART:20261017T070000Z
 DTEND:20261017T153000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 15:30: Gru
- ndlagen der Kameratechnik 01 KG\, Pieta Jorge (Ort: Campus der mdw)\n  ↳
-  Info: fix\; Abhaltung\; Schwenk\nSchärfe Übung\n
+DESCRIPTION:- 07:00 - 15:30 Uhr\n  Grundlagen der Kameratechnik 01 KG\, Pi
+ eta Jorge\n  Campus der mdw\n    ↳ Info: fix\; Abhaltung\; Schwenk\nSch
+ ärfe Übung\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Bildgestaltung 01 KG\, Benesch\, Cinematogra
  phy (BA)\, Semes...)
 DTSTART:20261019T070000Z
 DTEND:20261019T150000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 09:00: Bil
- dgestaltung 01 KG\, Benesch (Ort: Kleines Studio - Filmstudio (AW GEG09))
- \n  ↳ Info: fix\; Abhaltung\;\n\n• 09:00 - 11:00: Cinematography (BA)
- \, Semesterstufe 01 KK\, Benesch (Ort: Kleines Studio - Filmstudio (AW GEG
- 09))\n  ↳ Info: fix\; Abhaltung\;\n\n• 12:00 - 15:00: Grundlagen der K
- ameratechnik 01 KG\, Pieta Jorge (Ort: Kleines Studio - Filmstudio (AW GEG
- 09))\n  ↳ Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 07:00 - 09:00 Uhr\n  Bildgestaltung 01 KG\, Benesch\n  Klein
+ es Studio - Filmstudio (AW GEG09)\n    ↳ Info: fix\; Abhaltung\;\n\n- 09
+ :00 - 11:00 Uhr\n  Cinematography (BA)\, Semesterstufe 01 KK\, Benesch\n  
+ Kleines Studio - Filmstudio (AW GEG09)\n    ↳ Info: fix\; Abhaltung\;\n
+ \n- 12:00 - 15:00 Uhr\n  Grundlagen der Kameratechnik 01 KG\, Pieta Jorge
+ \n  Kleines Studio - Filmstudio (AW GEG09)\n    ↳ Info: fix\; Abhaltung
+ \;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 1 Termin(e) (Praktische Filmdramaturgie 01 SU\, Meisl)
 DTSTART:20261020T073000Z
 DTEND:20261020T110000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:30 - 11:00: Pra
- ktische Filmdramaturgie 01 SU\, Meisl (Ort: Arthouse-Kino (AW VEG06))\n  
- ↳ Info: fix\; Abhaltung\; Kati Resetarits\n
+DESCRIPTION:- 07:30 - 11:00 Uhr\n  Praktische Filmdramaturgie 01 SU\, Meis
+ l\n  Arthouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung\; Kati Reseta
+ rits\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Gestaltungskriterien der Regiearbeit 01 SU\,
   Canaval\, Regi...)
 DTSTART:20261021T070000Z
 DTEND:20261021T160000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 11:00: Ges
- taltungskriterien der Regiearbeit 01 SU\, Canaval (Ort: Arthouse-Kino (AW 
- VEG06))\n  ↳ Info: fix\; Abhaltung\;\n\n• 12:00 - 16:00: Regieseminar 
- 01 SU\, Hitz (Ort: Arthouse-Kino (AW VEG06))\n  ↳ Info: fix\; Abhaltung
- \;\n
+DESCRIPTION:- 07:00 - 11:00 Uhr\n  Gestaltungskriterien der Regiearbeit 01
+  SU\, Canaval\n  Arthouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung\;
+ \n\n- 12:00 - 16:00 Uhr\n  Regieseminar 01 SU\, Hitz\n  Arthouse-Kino (AW 
+ VEG06)\n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 1 Termin(e) (Grundlagen der Montage 01 SE\, Palm)
 DTSTART:20261022T073000Z
 DTEND:20261022T110000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:30 - 11:00: Gru
- ndlagen der Montage 01 SE\, Palm (Ort: Arthouse-Kino (AW VEG06))\n  ↳ In
- fo: fix\; Abhaltung\;\n
+DESCRIPTION:- 07:30 - 11:00 Uhr\n  Grundlagen der Montage 01 SE\, Palm\n  
+ Arthouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Grundlagen der Produktion 01 SU\, Kitzberger
   u Pichler\, Sc...)
 DTSTART:20261023T073000Z
 DTEND:20261023T140000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:30 - 10:00: Gru
- ndlagen der Produktion 01 SU\, Kitzberger u Pichler (Ort: Seminarraum 1 (A
- W VZG24))\n  ↳ Info: fix\; Abhaltung\;\n\n• 11:00 - 14:00: Schulproduk
- tion 01 KK\, Macher (Ort: Seminarraum 1 (AW VZG24))\n  ↳ Info: fix\; Abh
- altung\; gemeinsam mit zkf Produktion\nPitch der Projekte\, Themen Sicherh
- eit\, Budget\, Machbarkeit\n
+DESCRIPTION:- 07:30 - 10:00 Uhr\n  Grundlagen der Produktion 01 SU\, Kitzb
+ erger u Pichler\n  Seminarraum 1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung
+ \;\n\n- 11:00 - 14:00 Uhr\n  Schulproduktion 01 KK\, Macher\n  Seminarraum
+  1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung\; gemeinsam mit zkf Produktio
+ n\nPitch der Projekte\, Themen Sicherheit\, Budget\, Machbarkeit\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (O-Ton 01 KK\, Franck\, Grundlagen der Kamera
  technik 01 KG\, ...)
 DTSTART:20261024T070000Z
 DTEND:20261024T153000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 15:30: O-T
- on 01 KK\, Franck (Ort: Campus der mdw)\n  ↳ Info: fix\; Abhaltung\;\n\n
- • 07:00 - 15:30: Grundlagen der Kameratechnik 01 KG\, Pieta Jorge (Ort: 
- Campus der mdw)\n  ↳ Info: fix\; Abhaltung\; Schwenk\nSchärfe Übung\n
+DESCRIPTION:- 07:00 - 15:30 Uhr\n  O-Ton 01 KK\, Franck\n  Campus der mdw
+ \n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 15:30 Uhr\n  Grundlagen der
+  Kameratechnik 01 KG\, Pieta Jorge\n  Campus der mdw\n    ↳ Info: fix\; 
+ Abhaltung\; Schwenk\nSchärfe Übung\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 4 Termin(e) (Buch und Dramaturgie (BA)\, Semesterstufe 01
   KK\, Resetarits)
 DTSTART:20261027T083000Z
 DTEND:20261027T120000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 12:00: Buc
- h und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: Buch + Dra
- maturgie 2 (AW V0139))\n  ↳ Info: fix\; Abhaltung\;\n\n• 08:30 - 12:00
- : Buch und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: Semin
- arraum 3 (AW VZG34))\n  ↳ Info: fix\; Abhaltung\;\n\n• 08:30 - 12:00: 
- Buch und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: Bibliot
- hek (AW V0131))\n  ↳ Info: fix\; Abhaltung\;\n\n• 08:30 - 12:00: Buch 
- und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: Buch + Drama
- turgie 1 (AW V0135))\n  ↳ Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 08:30 - 12:00 Uhr\n  Buch und Dramaturgie (BA)\, Semesterstu
+ fe 01 KK\, Resetarits\n  Buch + Dramaturgie 2 (AW V0139)\n    ↳ Info: fi
+ x\; Abhaltung\;\n\n- 08:30 - 12:00 Uhr\n  Buch und Dramaturgie (BA)\, Seme
+ sterstufe 01 KK\, Resetarits\n  Seminarraum 3 (AW VZG34)\n    ↳ Info: fi
+ x\; Abhaltung\;\n\n- 08:30 - 12:00 Uhr\n  Buch und Dramaturgie (BA)\, Seme
+ sterstufe 01 KK\, Resetarits\n  Bibliothek (AW V0131)\n    ↳ Info: fix\;
+  Abhaltung\;\n\n- 08:30 - 12:00 Uhr\n  Buch und Dramaturgie (BA)\, Semeste
+ rstufe 01 KK\, Resetarits\n  Buch + Dramaturgie 1 (AW V0135)\n    ↳ Info
+ : fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Grundlagen filmischen Erzählens 01 SE\, Pre
  tterhofer\, Regi...)
 DTSTART:20261028T083000Z
 DTEND:20261028T170000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 12:00: Gru
- ndlagen filmischen Erzählens 01 SE\, Pretterhofer (Ort: Arthouse-Kino (AW
-  VEG06))\n  ↳ Info: fix\; Abhaltung\; Alexander Mahler\n\n• 13:00 - 17
- :00: Regie (BA)\, Semesterstufe 01 KK\, Albert (Ort: Sitzungszimmer (AW V0
- 102))\n  ↳ Info: fix\; Abhaltung\; Einzeltermine dok. Übung\nOrt zur Be
- sprechung folgt noch!\n
+DESCRIPTION:- 08:30 - 12:00 Uhr\n  Grundlagen filmischen Erzählens 01 SE
+ \, Pretterhofer\n  Arthouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung
+ \; Alexander Mahler\n\n- 13:00 - 17:00 Uhr\n  Regie (BA)\, Semesterstufe 0
+ 1 KK\, Albert\n  Sitzungszimmer (AW V0102)\n    ↳ Info: fix\; Abhaltung
+ \; Einzeltermine dok. Übung\nOrt zur Besprechung folgt noch!\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Grundlagen der Montage 01 SE\, Palm\, Grundl
  agen Digitale F...)
 DTSTART:20261029T090000Z
 DTEND:20261029T150000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 09:00 - 12:00: Gru
- ndlagen der Montage 01 SE\, Palm (Ort: Arthouse-Kino (AW VEG06))\n  ↳ In
- fo: fix\; Abhaltung\;\n\n• 13:00 - 15:00: Grundlagen Digitale Film- und 
- Medientechnik 01 SU\, Kunz (Ort: Arthouse-Kino (AW VEG06))\n  ↳ Info: fi
- x\; Abhaltung\;\n
+DESCRIPTION:- 09:00 - 12:00 Uhr\n  Grundlagen der Montage 01 SE\, Palm\n  
+ Arthouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung\;\n\n- 13:00 - 15:
+ 00 Uhr\n  Grundlagen Digitale Film- und Medientechnik 01 SU\, Kunz\n  Arth
+ ouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Grundlagen der Produktion 01 SU\, Kitzberger
   u Pichler\, Sc...)
 DTSTART:20261030T083000Z
 DTEND:20261030T150000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 12:00: Gru
- ndlagen der Produktion 01 SU\, Kitzberger u Pichler (Ort: Seminarraum 1 (A
- W VZG24))\n  ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 15:00: Schulproduk
- tion 01 KK\, Macher (Ort: Seminarraum 1 (AW VZG24))\n  ↳ Info: fix\; Abh
- altung\; finale Teameinteilung\, Termine\, Projekte\, Dispos\n
+DESCRIPTION:- 08:30 - 12:00 Uhr\n  Grundlagen der Produktion 01 SU\, Kitzb
+ erger u Pichler\n  Seminarraum 1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung
+ \;\n\n- 13:00 - 15:00 Uhr\n  Schulproduktion 01 KK\, Macher\n  Seminarraum
+  1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung\; finale Teameinteilung\, Ter
+ mine\, Projekte\, Dispos\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Bildgestaltung 01 KG\, Benesch\, Cinematogra
  phy (BA)\, Semes...)
 DTSTART:20261102T080000Z
 DTEND:20261102T160000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:00 - 10:00: Bil
- dgestaltung 01 KG\, Benesch (Ort: Kodak-Kino - Filmstudio (AW G0114))\n  
- ↳ Info: fix\; Abhaltung\;\n\n• 10:00 - 12:00: Cinematography (BA)\, Se
- mesterstufe 01 KK\, Benesch (Ort: Kodak-Kino - Filmstudio (AW G0114))\n  
- ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 16:00: Grundlagen der Kameratec
- hnik 01 KG\, Pieta Jorge (Ort: Kodak-Kino - Filmstudio (AW G0114))\n  ↳ 
- Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 08:00 - 10:00 Uhr\n  Bildgestaltung 01 KG\, Benesch\n  Kodak
+ -Kino - Filmstudio (AW G0114)\n    ↳ Info: fix\; Abhaltung\;\n\n- 10:00 
+ - 12:00 Uhr\n  Cinematography (BA)\, Semesterstufe 01 KK\, Benesch\n  Koda
+ k-Kino - Filmstudio (AW G0114)\n    ↳ Info: fix\; Abhaltung\;\n\n- 13:00
+  - 16:00 Uhr\n  Grundlagen der Kameratechnik 01 KG\, Pieta Jorge\n  Kodak-
+ Kino - Filmstudio (AW G0114)\n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Grundlagen filmischen Erzählens 01 SE\, Pre
  tterhofer\, Proj...)
 DTSTART:20261103T083000Z
 DTEND:20261103T180000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 12:00: Gru
- ndlagen filmischen Erzählens 01 SE\, Pretterhofer (Ort: Arthouse-Kino (AW
-  VEG06))\n  ↳ Info: fix\; Abhaltung\; Alexander Mahler\n\n• 13:00 - 18
- :00: Projekt Buch 01 (BA) PJ\, Resetarits (Ort: Ort noch nicht bekannt.)\n
-   ↳ Info: fix\; Abhaltung\; genauere Infos folgen noch\n
+DESCRIPTION:- 08:30 - 12:00 Uhr\n  Grundlagen filmischen Erzählens 01 SE
+ \, Pretterhofer\n  Arthouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung
+ \; Alexander Mahler\n\n- 13:00 - 18:00 Uhr\n  Projekt Buch 01 (BA) PJ\, Re
+ setarits\n  Ort noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; genau
+ ere Infos folgen noch\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Gestaltungskriterien der Regiearbeit 01 SU\,
   Canaval\, Regi...)
 DTSTART:20261104T080000Z
 DTEND:20261104T170000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:00 - 12:00: Ges
- taltungskriterien der Regiearbeit 01 SU\, Canaval (Ort: Arthouse-Kino (AW 
- VEG06))\n  ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 17:00: Regieseminar 
- 01 SU\, Hitz (Ort: Arthouse-Kino (AW VEG06))\n  ↳ Info: fix\; Abhaltung
- \;\n
+DESCRIPTION:- 08:00 - 12:00 Uhr\n  Gestaltungskriterien der Regiearbeit 01
+  SU\, Canaval\n  Arthouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung\;
+ \n\n- 13:00 - 17:00 Uhr\n  Regieseminar 01 SU\, Hitz\n  Arthouse-Kino (AW 
+ VEG06)\n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Einführung in die Medien- und Filmwissensch
  aft SE\, Parth)
 DTSTART:20261105T090000Z
 DTEND:20261105T150000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 09:00 - 12:00: Ein
- führung in die Medien- und Filmwissenschaft SE\, Parth (Ort: Kodak-Kino -
-  Filmstudio (AW G0114))\n  ↳ Info: fix\; Abhaltung\;\n\n• 12:00 - 15:0
- 0: Einführung in die Medien- und Filmwissenschaft SE\, Parth (Ort: Arthou
- se-Kino (AW VEG06))\n  ↳ Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 09:00 - 12:00 Uhr\n  Einführung in die Medien- und Filmwiss
+ enschaft SE\, Parth\n  Kodak-Kino - Filmstudio (AW G0114)\n    ↳ Info: f
+ ix\; Abhaltung\;\n\n- 12:00 - 15:00 Uhr\n  Einführung in die Medien- und 
+ Filmwissenschaft SE\, Parth\n  Arthouse-Kino (AW VEG06)\n    ↳ Info: fix
+ \; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 1 Termin(e) (Grundlagen der Produktion 01 SU\, Kitzberger
   u Pichler)
 DTSTART:20261106T083000Z
 DTEND:20261106T110000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 11:00: Gru
- ndlagen der Produktion 01 SU\, Kitzberger u Pichler (Ort: Seminarraum 1 (A
- W VZG24))\n  ↳ Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 08:30 - 11:00 Uhr\n  Grundlagen der Produktion 01 SU\, Kitzb
+ erger u Pichler\n  Seminarraum 1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung
+ \;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Bildgestaltung 01 KG\, Benesch\, Cinematogra
  phy (BA)\, Semes...)
 DTSTART:20261109T080000Z
 DTEND:20261109T160000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:00 - 10:00: Bil
- dgestaltung 01 KG\, Benesch (Ort: Kleines Studio - Filmstudio (AW GEG09))
- \n  ↳ Info: fix\; Abhaltung\;\n\n• 10:00 - 12:00: Cinematography (BA)
- \, Semesterstufe 01 KK\, Benesch (Ort: Kleines Studio - Filmstudio (AW GEG
- 09))\n  ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 16:00: Grundlagen der K
- ameratechnik 01 KG\, Pieta Jorge (Ort: Kleines Studio - Filmstudio (AW GEG
- 09))\n  ↳ Info: fix\; Abhaltung\; Geräte ausfassen und bis Freitag eins
- tellen\n
+DESCRIPTION:- 08:00 - 10:00 Uhr\n  Bildgestaltung 01 KG\, Benesch\n  Klein
+ es Studio - Filmstudio (AW GEG09)\n    ↳ Info: fix\; Abhaltung\;\n\n- 10
+ :00 - 12:00 Uhr\n  Cinematography (BA)\, Semesterstufe 01 KK\, Benesch\n  
+ Kleines Studio - Filmstudio (AW GEG09)\n    ↳ Info: fix\; Abhaltung\;\n
+ \n- 13:00 - 16:00 Uhr\n  Grundlagen der Kameratechnik 01 KG\, Pieta Jorge
+ \n  Kleines Studio - Filmstudio (AW GEG09)\n    ↳ Info: fix\; Abhaltung
+ \; Geräte ausfassen und bis Freitag einstellen\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Praktische Filmdramaturgie 01 SU\, Meisl\, R
  egie (BA)\, Seme...)
 DTSTART:20261110T083000Z
 DTEND:20261110T170000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 12:00: Pra
- ktische Filmdramaturgie 01 SU\, Meisl (Ort: Kodak-Kino - Filmstudio (AW G0
- 114))\n  ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 17:00: Regie (BA)\, Se
- mesterstufe 01 KK\, Albert (Ort: Kleines Studio - Filmstudio (AW GEG09))\n
-   ↳ Info: fix\; Abhaltung\; Unterricht mit Fred Kelemen\n
+DESCRIPTION:- 08:30 - 12:00 Uhr\n  Praktische Filmdramaturgie 01 SU\, Meis
+ l\n  Kodak-Kino - Filmstudio (AW G0114)\n    ↳ Info: fix\; Abhaltung\;\n
+ \n- 13:00 - 17:00 Uhr\n  Regie (BA)\, Semesterstufe 01 KK\, Albert\n  Klei
+ nes Studio - Filmstudio (AW GEG09)\n    ↳ Info: fix\; Abhaltung\; Unterr
+ icht mit Fred Kelemen\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Gestaltungskriterien der Regiearbeit 01 SU\,
   Canaval\, Regi...)
 DTSTART:20261111T080000Z
 DTEND:20261111T170000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:00 - 12:00: Ges
- taltungskriterien der Regiearbeit 01 SU\, Canaval (Ort: Kleines Studio - F
- ilmstudio (AW GEG09))\n  ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 17:00:
-  Regie (BA)\, Semesterstufe 01 KK\, Albert (Ort: Regie 1 (AW V0126))\n  
- ↳ Info: fix\; Abhaltung\; Einzeltermine dok. Übung\n
+DESCRIPTION:- 08:00 - 12:00 Uhr\n  Gestaltungskriterien der Regiearbeit 01
+  SU\, Canaval\n  Kleines Studio - Filmstudio (AW GEG09)\n    ↳ Info: fix
+ \; Abhaltung\;\n\n- 13:00 - 17:00 Uhr\n  Regie (BA)\, Semesterstufe 01 KK
+ \, Albert\n  Regie 1 (AW V0126)\n    ↳ Info: fix\; Abhaltung\; Einzelter
+ mine dok. Übung\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 4 Termin(e) (Grundlagen der Montage 01 SE\, Palm\, Montag
  e (BA)\, Semeste...)
 DTSTART:20261112T083000Z
 DTEND:20261112T160000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 12:00: Gru
- ndlagen der Montage 01 SE\, Palm (Ort: Seminarraum 1 (AW VZG24))\n  ↳ In
- fo: fix\; Abhaltung\;\n\n• 13:00 - 16:00: Montage (BA)\, Semesterstufe 0
- 1 KK\, Palm (Ort: Seminarraum 1 (AW VZG24))\n  ↳ Info: fix\; Abhaltung\;
-  Kleingruppen\n\n• 13:00 - 16:00: Montage (BA)\, Semesterstufe 01 KK\, P
- alm (Ort: Projektraum 2 (AW V0148))\n  ↳ Info: fix\; Abhaltung\; Kleingr
- uppen\n\n• 13:00 - 16:00: Montage (BA)\, Semesterstufe 01 KK\, Palm (Ort
- : Seminarraum 3 (AW VZG34))\n  ↳ Info: fix\; Abhaltung\; Kleingruppen\n
+DESCRIPTION:- 08:30 - 12:00 Uhr\n  Grundlagen der Montage 01 SE\, Palm\n  
+ Seminarraum 1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung\;\n\n- 13:00 - 16:
+ 00 Uhr\n  Montage (BA)\, Semesterstufe 01 KK\, Palm\n  Seminarraum 1 (AW V
+ ZG24)\n    ↳ Info: fix\; Abhaltung\; Kleingruppen\n\n- 13:00 - 16:00 Uhr
+ \n  Montage (BA)\, Semesterstufe 01 KK\, Palm\n  Projektraum 2 (AW V0148)
+ \n    ↳ Info: fix\; Abhaltung\; Kleingruppen\n\n- 13:00 - 16:00 Uhr\n  M
+ ontage (BA)\, Semesterstufe 01 KK\, Palm\n  Seminarraum 3 (AW VZG34)\n    
+ ↳ Info: fix\; Abhaltung\; Kleingruppen\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 1 Termin(e) (O-Ton 01 KK\, Franck)
 DTSTART:20261113T083000Z
 DTEND:20261113T123000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 12:30: O-T
- on 01 KK\, Franck (Ort: Kodak-Kino - Filmstudio (AW G0114))\n  ↳ Info: f
- ix\; Abhaltung\;\n
+DESCRIPTION:- 08:30 - 12:30 Uhr\n  O-Ton 01 KK\, Franck\n  Kodak-Kino - Fi
+ lmstudio (AW G0114)\n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Projekt Produktion 01 (BA) PJ\, Kitzberger\,
   Projekt Regie ...)
 DTSTART:20261116T070000Z
 DTEND:20261116T190000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 19:00: Pro
- jekt Produktion 01 (BA) PJ\, Kitzberger (Ort: Ort noch nicht bekannt.)\n  
- ↳ Info: fix\; Abhaltung\; Dreh 1\,2\,3\,4\n\n• 07:00 - 19:00: Projekt 
- Regie 01 (BA) PJ\, Hitz (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fix\; 
- Abhaltung\; Dreh 1\,2\,3\,4\n\n• 07:00 - 19:00: Projekt Cinematography 0
- 1 (BA) PJ\, Benesch (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fix\; Abha
- ltung\; Dreh 1\,2\,3\,4\n
+DESCRIPTION:- 07:00 - 19:00 Uhr\n  Projekt Produktion 01 (BA) PJ\, Kitzber
+ ger\n  Ort noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 1\,2
+ \,3\,4\n\n- 07:00 - 19:00 Uhr\n  Projekt Regie 01 (BA) PJ\, Hitz\n  Ort no
+ ch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 1\,2\,3\,4\n\n- 07
+ :00 - 19:00 Uhr\n  Projekt Cinematography 01 (BA) PJ\, Benesch\n  Ort noch
+  nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 1\,2\,3\,4\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Projekt Cinematography 01 (BA) PJ\, Benesch
  \, Projekt Regie...)
 DTSTART:20261117T070000Z
 DTEND:20261117T190000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 19:00: Pro
- jekt Cinematography 01 (BA) PJ\, Benesch (Ort: Ort noch nicht bekannt.)\n 
-  ↳ Info: fix\; Abhaltung\; Dreh 1\,2\,3\,4\n\n• 07:00 - 19:00: Projekt
-  Regie 01 (BA) PJ\, Hitz (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fix\;
-  Abhaltung\; Dreh 1\,2\,3\,4\n\n• 07:00 - 19:00: Projekt Produktion 01 (
- BA) PJ\, Kitzberger (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fix\; Abha
- ltung\; Dreh 1\,2\,3\,4\n
+DESCRIPTION:- 07:00 - 19:00 Uhr\n  Projekt Cinematography 01 (BA) PJ\, Ben
+ esch\n  Ort noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 1\,2
+ \,3\,4\n\n- 07:00 - 19:00 Uhr\n  Projekt Regie 01 (BA) PJ\, Hitz\n  Ort no
+ ch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 1\,2\,3\,4\n\n- 07
+ :00 - 19:00 Uhr\n  Projekt Produktion 01 (BA) PJ\, Kitzberger\n  Ort noch 
+ nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 1\,2\,3\,4\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Projekt Cinematography 01 (BA) PJ\, Benesch
  \, Projekt Regie...)
 DTSTART:20261118T070000Z
 DTEND:20261118T190000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 19:00: Pro
- jekt Cinematography 01 (BA) PJ\, Benesch (Ort: Ort noch nicht bekannt.)\n 
-  ↳ Info: fix\; Abhaltung\; Dreh 5\,6\,7\,8\n\n• 07:00 - 19:00: Projekt
-  Regie 01 (BA) PJ\, Hitz (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fix\;
-  Abhaltung\; Dreh 5\,6\,7\,8\n\n• 07:00 - 19:00: Projekt Produktion 01 (
- BA) PJ\, Kitzberger (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fix\; Abha
- ltung\; Dreh 5\,6\,7\,8\n
+DESCRIPTION:- 07:00 - 19:00 Uhr\n  Projekt Cinematography 01 (BA) PJ\, Ben
+ esch\n  Ort noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 5\,6
+ \,7\,8\n\n- 07:00 - 19:00 Uhr\n  Projekt Regie 01 (BA) PJ\, Hitz\n  Ort no
+ ch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 5\,6\,7\,8\n\n- 07
+ :00 - 19:00 Uhr\n  Projekt Produktion 01 (BA) PJ\, Kitzberger\n  Ort noch 
+ nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 5\,6\,7\,8\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Projekt Produktion 01 (BA) PJ\, Kitzberger\,
   Projekt Regie ...)
 DTSTART:20261119T070000Z
 DTEND:20261119T190000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 19:00: Pro
- jekt Produktion 01 (BA) PJ\, Kitzberger (Ort: Ort noch nicht bekannt.)\n  
- ↳ Info: fix\; Abhaltung\; Dreh 5\,6\,7\,8\n\n• 07:00 - 19:00: Projekt 
- Regie 01 (BA) PJ\, Hitz (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fix\; 
- Abhaltung\; Dreh 5\,6\,7\,8\n\n• 07:00 - 19:00: Projekt Cinematography 0
- 1 (BA) PJ\, Benesch (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fix\; Abha
- ltung\; Dreh 5\,6\,7\,8\n
+DESCRIPTION:- 07:00 - 19:00 Uhr\n  Projekt Produktion 01 (BA) PJ\, Kitzber
+ ger\n  Ort noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 5\,6
+ \,7\,8\n\n- 07:00 - 19:00 Uhr\n  Projekt Regie 01 (BA) PJ\, Hitz\n  Ort no
+ ch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 5\,6\,7\,8\n\n- 07
+ :00 - 19:00 Uhr\n  Projekt Cinematography 01 (BA) PJ\, Benesch\n  Ort noch
+  nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 5\,6\,7\,8\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Projekt Cinematography 01 (BA) PJ\, Benesch
  \, Projekt Regie...)
 DTSTART:20261120T070000Z
 DTEND:20261120T190000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 19:00: Pro
- jekt Cinematography 01 (BA) PJ\, Benesch (Ort: Ort noch nicht bekannt.)\n 
-  ↳ Info: fix\; Abhaltung\; Dreh 9\,10\,11\,12\n\n• 07:00 - 19:00: Proj
- ekt Regie 01 (BA) PJ\, Hitz (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fi
- x\; Abhaltung\; Dreh 9\,10\,11\,12\n\n• 07:00 - 19:00: Projekt Produktio
- n 01 (BA) PJ\, Kitzberger (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fix
- \; Abhaltung\; Dreh 9\,10\,11\,12\n
+DESCRIPTION:- 07:00 - 19:00 Uhr\n  Projekt Cinematography 01 (BA) PJ\, Ben
+ esch\n  Ort noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 9\,1
+ 0\,11\,12\n\n- 07:00 - 19:00 Uhr\n  Projekt Regie 01 (BA) PJ\, Hitz\n  Ort
+  noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 9\,10\,11\,12\n
+ \n- 07:00 - 19:00 Uhr\n  Projekt Produktion 01 (BA) PJ\, Kitzberger\n  Ort
+  noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 9\,10\,11\,12\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Projekt Regie 01 (BA) PJ\, Hitz\, Projekt Pr
  oduktion 01 (BA...)
 DTSTART:20261121T070000Z
 DTEND:20261121T190000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 19:00: Pro
- jekt Regie 01 (BA) PJ\, Hitz (Ort: Ort noch nicht bekannt.)\n  ↳ Info: f
- ix\; Abhaltung\; Dreh 9\,10\,11\,12\n\n• 07:00 - 19:00: Projekt Produkti
- on 01 (BA) PJ\, Kitzberger (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fix
- \; Abhaltung\; Dreh 9\,10\,11\,12\n\n• 07:00 - 19:00: Projekt Cinematogr
- aphy 01 (BA) PJ\, Benesch (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fix
- \; Abhaltung\; Dreh 9\,10\,11\,12\n
+DESCRIPTION:- 07:00 - 19:00 Uhr\n  Projekt Regie 01 (BA) PJ\, Hitz\n  Ort 
+ noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 9\,10\,11\,12\n
+ \n- 07:00 - 19:00 Uhr\n  Projekt Produktion 01 (BA) PJ\, Kitzberger\n  Ort
+  noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 9\,10\,11\,12\n
+ \n- 07:00 - 19:00 Uhr\n  Projekt Cinematography 01 (BA) PJ\, Benesch\n  Or
+ t noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 9\,10\,11\,12
+ \n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Projekt Produktion 01 (BA) PJ\, Kitzberger\,
   Projekt Cinema...)
 DTSTART:20261123T070000Z
 DTEND:20261123T190000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 19:00: Pro
- jekt Produktion 01 (BA) PJ\, Kitzberger (Ort: Ort noch nicht bekannt.)\n  
- ↳ Info: fix\; Abhaltung\; Dreh 13\,14\,15\,16\n\n• 07:00 - 19:00: Proj
- ekt Cinematography 01 (BA) PJ\, Benesch (Ort: Ort noch nicht bekannt.)\n  
- ↳ Info: fix\; Abhaltung\; Dreh 13\,14\,15\,16\n\n• 07:00 - 19:00: Proj
- ekt Regie 01 (BA) PJ\, Hitz (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fi
- x\; Abhaltung\; Dreh 13\,14\,15\,16\n
+DESCRIPTION:- 07:00 - 19:00 Uhr\n  Projekt Produktion 01 (BA) PJ\, Kitzber
+ ger\n  Ort noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 13\,1
+ 4\,15\,16\n\n- 07:00 - 19:00 Uhr\n  Projekt Cinematography 01 (BA) PJ\, Be
+ nesch\n  Ort noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 13
+ \,14\,15\,16\n\n- 07:00 - 19:00 Uhr\n  Projekt Regie 01 (BA) PJ\, Hitz\n  
+ Ort noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 13\,14\,15\,
+ 16\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Projekt Regie 01 (BA) PJ\, Hitz\, Projekt Pr
  oduktion 01 (BA...)
 DTSTART:20261124T070000Z
 DTEND:20261124T190000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 19:00: Pro
- jekt Regie 01 (BA) PJ\, Hitz (Ort: Ort noch nicht bekannt.)\n  ↳ Info: f
- ix\; Abhaltung\; Dreh 13\,14\,15\,16\n\n• 07:00 - 19:00: Projekt Produkt
- ion 01 (BA) PJ\, Kitzberger (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fi
- x\; Abhaltung\; Dreh 13\,14\,15\,16\n\n• 07:00 - 19:00: Projekt Cinemato
- graphy 01 (BA) PJ\, Benesch (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fi
- x\; Abhaltung\; Dreh 13\,14\,15\,16\n
+DESCRIPTION:- 07:00 - 19:00 Uhr\n  Projekt Regie 01 (BA) PJ\, Hitz\n  Ort 
+ noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 13\,14\,15\,16\n
+ \n- 07:00 - 19:00 Uhr\n  Projekt Produktion 01 (BA) PJ\, Kitzberger\n  Ort
+  noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 13\,14\,15\,16
+ \n\n- 07:00 - 19:00 Uhr\n  Projekt Cinematography 01 (BA) PJ\, Benesch\n  
+ Ort noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 13\,14\,15\,
+ 16\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Projekt Produktion 01 (BA) PJ\, Kitzberger\,
   Projekt Regie ...)
 DTSTART:20261125T070000Z
 DTEND:20261125T190000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 19:00: Pro
- jekt Produktion 01 (BA) PJ\, Kitzberger (Ort: Ort noch nicht bekannt.)\n  
- ↳ Info: fix\; Abhaltung\; Dreh 17\,18\,19\,20\n\n• 07:00 - 19:00: Proj
- ekt Regie 01 (BA) PJ\, Hitz (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fi
- x\; Abhaltung\; Dreh 17\,18\,19\,20\n\n• 07:00 - 19:00: Projekt Cinemato
- graphy 01 (BA) PJ\, Benesch (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fi
- x\; Abhaltung\; Dreh 17\,18\,19\,20\n
+DESCRIPTION:- 07:00 - 19:00 Uhr\n  Projekt Produktion 01 (BA) PJ\, Kitzber
+ ger\n  Ort noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 17\,1
+ 8\,19\,20\n\n- 07:00 - 19:00 Uhr\n  Projekt Regie 01 (BA) PJ\, Hitz\n  Ort
+  noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 17\,18\,19\,20
+ \n\n- 07:00 - 19:00 Uhr\n  Projekt Cinematography 01 (BA) PJ\, Benesch\n  
+ Ort noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 17\,18\,19\,
+ 20\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Projekt Regie 01 (BA) PJ\, Hitz\, Projekt Pr
  oduktion 01 (BA...)
 DTSTART:20261126T070000Z
 DTEND:20261126T190000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 19:00: Pro
- jekt Regie 01 (BA) PJ\, Hitz (Ort: Ort noch nicht bekannt.)\n  ↳ Info: f
- ix\; Abhaltung\; Dreh 17\,18\,19\,20\n\n• 07:00 - 19:00: Projekt Produkt
- ion 01 (BA) PJ\, Kitzberger (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fi
- x\; Abhaltung\; Dreh 17\,18\,19\,20\n\n• 07:00 - 19:00: Projekt Cinemato
- graphy 01 (BA) PJ\, Benesch (Ort: Ort noch nicht bekannt.)\n  ↳ Info: fi
- x\; Abhaltung\; Dreh 17\,18\,19\,20\n
+DESCRIPTION:- 07:00 - 19:00 Uhr\n  Projekt Regie 01 (BA) PJ\, Hitz\n  Ort 
+ noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 17\,18\,19\,20\n
+ \n- 07:00 - 19:00 Uhr\n  Projekt Produktion 01 (BA) PJ\, Kitzberger\n  Ort
+  noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 17\,18\,19\,20
+ \n\n- 07:00 - 19:00 Uhr\n  Projekt Cinematography 01 (BA) PJ\, Benesch\n  
+ Ort noch nicht bekannt.\n    ↳ Info: fix\; Abhaltung\; Dreh 17\,18\,19\,
+ 20\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 11 Termin(e) (Schnittsysteme KG\, Foerster u Schmid)
 DTSTART:20261127T090000Z
 DTEND:20261127T160000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 09:00 - 12:00: Sch
- nittsysteme KG\, Foerster u Schmid (Ort: Medialab (AW VZG28))\n  ↳ Info:
-  fix\; Abhaltung\; Gruppe B\n\n• 13:00 - 16:00: Schnittsysteme KG\, Foer
- ster u Schmid (Ort: Bild + Tonschnitt 01 (AW V0105))\n  ↳ Info: fix\; Ab
- haltung\; Gruppe B\n\n• 13:00 - 16:00: Schnittsysteme KG\, Foerster u Sc
- hmid (Ort: Bild + Tonschnitt 06 (AW V0115))\n  ↳ Info: fix\; Abhaltung\;
-  Gruppe B\n\n• 13:00 - 16:00: Schnittsysteme KG\, Foerster u Schmid (Ort
- : Bild + Tonschnitt 04 (AW V0111))\n  ↳ Info: fix\; Abhaltung\; Gruppe B
- \n\n• 13:00 - 16:00: Schnittsysteme KG\, Foerster u Schmid (Ort: Mediala
- b (AW VZG28))\n  ↳ Info: fix\; Abhaltung\; Gruppe A\n\n• 13:00 - 16:00
- : Schnittsysteme KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 08 (AW V01
- 27))\n  ↳ Info: fix\; Abhaltung\; Gruppe B\n\n• 13:00 - 16:00: Schnitt
- systeme KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 07 (AW V0117))\n  
- ↳ Info: fix\; Abhaltung\; Gruppe B\n\n• 13:00 - 16:00: Schnittsysteme 
- KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 09 (AW V0172))\n  ↳ Info:
-  fix\; Abhaltung\; Gruppe B\n\n• 13:00 - 16:00: Schnittsysteme KG\, Foer
- ster u Schmid (Ort: Bild + Tonschnitt 03 (AW V0109))\n  ↳ Info: fix\; Ab
- haltung\; Gruppe B\n\n• 13:00 - 16:00: Schnittsysteme KG\, Foerster u Sc
- hmid (Ort: Bild + Tonschnitt 05 (AW V0113))\n  ↳ Info: fix\; Abhaltung\;
-  Gruppe B\n\n• 13:00 - 16:00: Schnittsysteme KG\, Foerster u Schmid (Ort
- : Bild + Tonschnitt 02 (AW V0107))\n  ↳ Info: fix\; Abhaltung\; Gruppe B
- \n
+DESCRIPTION:- 09:00 - 12:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n
+   Medialab (AW VZG28)\n    ↳ Info: fix\; Abhaltung\; Gruppe B\n\n- 13:00
+  - 16:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Bild + Tonschnitt
+  01 (AW V0105)\n    ↳ Info: fix\; Abhaltung\; Gruppe B\n\n- 13:00 - 16:0
+ 0 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Bild + Tonschnitt 06 (AW
+  V0115)\n    ↳ Info: fix\; Abhaltung\; Gruppe B\n\n- 13:00 - 16:00 Uhr\n
+   Schnittsysteme KG\, Foerster u Schmid\n  Bild + Tonschnitt 04 (AW V0111)
+ \n    ↳ Info: fix\; Abhaltung\; Gruppe B\n\n- 13:00 - 16:00 Uhr\n  Schni
+ ttsysteme KG\, Foerster u Schmid\n  Medialab (AW VZG28)\n    ↳ Info: fix
+ \; Abhaltung\; Gruppe A\n\n- 13:00 - 16:00 Uhr\n  Schnittsysteme KG\, Foer
+ ster u Schmid\n  Bild + Tonschnitt 08 (AW V0127)\n    ↳ Info: fix\; Abha
+ ltung\; Gruppe B\n\n- 13:00 - 16:00 Uhr\n  Schnittsysteme KG\, Foerster u 
+ Schmid\n  Bild + Tonschnitt 07 (AW V0117)\n    ↳ Info: fix\; Abhaltung\;
+  Gruppe B\n\n- 13:00 - 16:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid
+ \n  Bild + Tonschnitt 09 (AW V0172)\n    ↳ Info: fix\; Abhaltung\; Grupp
+ e B\n\n- 13:00 - 16:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Bil
+ d + Tonschnitt 03 (AW V0109)\n    ↳ Info: fix\; Abhaltung\; Gruppe B\n\n
+ - 13:00 - 16:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Bild + Ton
+ schnitt 05 (AW V0113)\n    ↳ Info: fix\; Abhaltung\; Gruppe B\n\n- 13:00
+  - 16:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Bild + Tonschnitt
+  02 (AW V0107)\n    ↳ Info: fix\; Abhaltung\; Gruppe B\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 20 Termin(e) (Schnittsysteme KG\, Foerster u Schmid)
 DTSTART:20261130T090000Z
 DTEND:20261130T160000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 09:00 - 12:00: Sch
- nittsysteme KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 06 (AW V0115))
- \n  ↳ Info: fix\; Abhaltung\; Gruppe A\n\n• 09:00 - 12:00: Schnittsyst
- eme KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 03 (AW V0109))\n  ↳ I
- nfo: fix\; Abhaltung\; Gruppe A\n\n• 09:00 - 12:00: Schnittsysteme KG\, 
- Foerster u Schmid (Ort: Bild + Tonschnitt 09 (AW V0172))\n  ↳ Info: fix
- \; Abhaltung\; Gruppe A\n\n• 09:00 - 12:00: Schnittsysteme KG\, Foerster
-  u Schmid (Ort: Medialab (AW VZG28))\n  ↳ Info: fix\; Abhaltung\; Gruppe
-  B\n\n• 09:00 - 12:00: Schnittsysteme KG\, Foerster u Schmid (Ort: Bild 
- + Tonschnitt 01 (AW V0105))\n  ↳ Info: fix\; Abhaltung\; Gruppe A\n\n•
-  09:00 - 12:00: Schnittsysteme KG\, Foerster u Schmid (Ort: Bild + Tonschn
- itt 05 (AW V0113))\n  ↳ Info: fix\; Abhaltung\; Gruppe A\n\n• 09:00 - 
- 12:00: Schnittsysteme KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 04 (A
- W V0111))\n  ↳ Info: fix\; Abhaltung\; Gruppe A\n\n• 09:00 - 12:00: Sc
- hnittsysteme KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 07 (AW V0117))
- \n  ↳ Info: fix\; Abhaltung\; Gruppe A\n\n• 09:00 - 12:00: Schnittsyst
- eme KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 02 (AW V0107))\n  ↳ I
- nfo: fix\; Abhaltung\; Gruppe A\n\n• 09:00 - 12:00: Schnittsysteme KG\, 
- Foerster u Schmid (Ort: Bild + Tonschnitt 08 (AW V0127))\n  ↳ Info: fix
- \; Abhaltung\; Gruppe A\n\n• 13:00 - 16:00: Schnittsysteme KG\, Foerster
-  u Schmid (Ort: Medialab (AW VZG28))\n  ↳ Info: fix\; Abhaltung\; Gruppe
-  A\n\n• 13:00 - 16:00: Schnittsysteme KG\, Foerster u Schmid (Ort: Bild 
- + Tonschnitt 04 (AW V0111))\n  ↳ Info: fix\; Abhaltung\; Gruppe B\n\n•
-  13:00 - 16:00: Schnittsysteme KG\, Foerster u Schmid (Ort: Bild + Tonschn
- itt 06 (AW V0115))\n  ↳ Info: fix\; Abhaltung\; Gruppe B\n\n• 13:00 - 
- 16:00: Schnittsysteme KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 05 (A
- W V0113))\n  ↳ Info: fix\; Abhaltung\; Gruppe B\n\n• 13:00 - 16:00: Sc
- hnittsysteme KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 01 (AW V0105))
- \n  ↳ Info: fix\; Abhaltung\; Gruppe B\n\n• 13:00 - 16:00: Schnittsyst
- eme KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 09 (AW V0172))\n  ↳ I
- nfo: fix\; Abhaltung\; Gruppe B\n\n• 13:00 - 16:00: Schnittsysteme KG\, 
- Foerster u Schmid (Ort: Bild + Tonschnitt 03 (AW V0109))\n  ↳ Info: fix
- \; Abhaltung\; Gruppe B\n\n• 13:00 - 16:00: Schnittsysteme KG\, Foerster
-  u Schmid (Ort: Bild + Tonschnitt 08 (AW V0127))\n  ↳ Info: fix\; Abhalt
- ung\; Gruppe B\n\n• 13:00 - 16:00: Schnittsysteme KG\, Foerster u Schmid
-  (Ort: Bild + Tonschnitt 07 (AW V0117))\n  ↳ Info: fix\; Abhaltung\; Gru
- ppe B\n\n• 13:00 - 16:00: Schnittsysteme KG\, Foerster u Schmid (Ort: Bi
- ld + Tonschnitt 02 (AW V0107))\n  ↳ Info: fix\; Abhaltung\; Gruppe B\n
+DESCRIPTION:- 09:00 - 12:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n
+   Bild + Tonschnitt 06 (AW V0115)\n    ↳ Info: fix\; Abhaltung\; Gruppe 
+ A\n\n- 09:00 - 12:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Bild 
+ + Tonschnitt 03 (AW V0109)\n    ↳ Info: fix\; Abhaltung\; Gruppe A\n\n- 
+ 09:00 - 12:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Bild + Tonsc
+ hnitt 09 (AW V0172)\n    ↳ Info: fix\; Abhaltung\; Gruppe A\n\n- 09:00 -
+  12:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Medialab (AW VZG28)
+ \n    ↳ Info: fix\; Abhaltung\; Gruppe B\n\n- 09:00 - 12:00 Uhr\n  Schni
+ ttsysteme KG\, Foerster u Schmid\n  Bild + Tonschnitt 01 (AW V0105)\n    
+ ↳ Info: fix\; Abhaltung\; Gruppe A\n\n- 09:00 - 12:00 Uhr\n  Schnittsyst
+ eme KG\, Foerster u Schmid\n  Bild + Tonschnitt 05 (AW V0113)\n    ↳ Inf
+ o: fix\; Abhaltung\; Gruppe A\n\n- 09:00 - 12:00 Uhr\n  Schnittsysteme KG
+ \, Foerster u Schmid\n  Bild + Tonschnitt 04 (AW V0111)\n    ↳ Info: fix
+ \; Abhaltung\; Gruppe A\n\n- 09:00 - 12:00 Uhr\n  Schnittsysteme KG\, Foer
+ ster u Schmid\n  Bild + Tonschnitt 07 (AW V0117)\n    ↳ Info: fix\; Abha
+ ltung\; Gruppe A\n\n- 09:00 - 12:00 Uhr\n  Schnittsysteme KG\, Foerster u 
+ Schmid\n  Bild + Tonschnitt 02 (AW V0107)\n    ↳ Info: fix\; Abhaltung\;
+  Gruppe A\n\n- 09:00 - 12:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid
+ \n  Bild + Tonschnitt 08 (AW V0127)\n    ↳ Info: fix\; Abhaltung\; Grupp
+ e A\n\n- 13:00 - 16:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Med
+ ialab (AW VZG28)\n    ↳ Info: fix\; Abhaltung\; Gruppe A\n\n- 13:00 - 16
+ :00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Bild + Tonschnitt 04 (
+ AW V0111)\n    ↳ Info: fix\; Abhaltung\; Gruppe B\n\n- 13:00 - 16:00 Uhr
+ \n  Schnittsysteme KG\, Foerster u Schmid\n  Bild + Tonschnitt 06 (AW V011
+ 5)\n    ↳ Info: fix\; Abhaltung\; Gruppe B\n\n- 13:00 - 16:00 Uhr\n  Sch
+ nittsysteme KG\, Foerster u Schmid\n  Bild + Tonschnitt 05 (AW V0113)\n   
+  ↳ Info: fix\; Abhaltung\; Gruppe B\n\n- 13:00 - 16:00 Uhr\n  Schnittsys
+ teme KG\, Foerster u Schmid\n  Bild + Tonschnitt 01 (AW V0105)\n    ↳ In
+ fo: fix\; Abhaltung\; Gruppe B\n\n- 13:00 - 16:00 Uhr\n  Schnittsysteme KG
+ \, Foerster u Schmid\n  Bild + Tonschnitt 09 (AW V0172)\n    ↳ Info: fix
+ \; Abhaltung\; Gruppe B\n\n- 13:00 - 16:00 Uhr\n  Schnittsysteme KG\, Foer
+ ster u Schmid\n  Bild + Tonschnitt 03 (AW V0109)\n    ↳ Info: fix\; Abha
+ ltung\; Gruppe B\n\n- 13:00 - 16:00 Uhr\n  Schnittsysteme KG\, Foerster u 
+ Schmid\n  Bild + Tonschnitt 08 (AW V0127)\n    ↳ Info: fix\; Abhaltung\;
+  Gruppe B\n\n- 13:00 - 16:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid
+ \n  Bild + Tonschnitt 07 (AW V0117)\n    ↳ Info: fix\; Abhaltung\; Grupp
+ e B\n\n- 13:00 - 16:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Bil
+ d + Tonschnitt 02 (AW V0107)\n    ↳ Info: fix\; Abhaltung\; Gruppe B\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 20 Termin(e) (Schnittsysteme KG\, Foerster u Schmid)
 DTSTART:20261201T090000Z
 DTEND:20261201T160000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 09:00 - 12:00: Sch
- nittsysteme KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 09 (AW V0172))
- \n  ↳ Info: fix\; Abhaltung\; Gruppe A\n\n• 09:00 - 12:00: Schnittsyst
- eme KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 07 (AW V0117))\n  ↳ I
- nfo: fix\; Abhaltung\; Gruppe A\n\n• 09:00 - 12:00: Schnittsysteme KG\, 
- Foerster u Schmid (Ort: Bild + Tonschnitt 06 (AW V0115))\n  ↳ Info: fix
- \; Abhaltung\; Gruppe A\n\n• 09:00 - 12:00: Schnittsysteme KG\, Foerster
-  u Schmid (Ort: Bild + Tonschnitt 03 (AW V0109))\n  ↳ Info: fix\; Abhalt
- ung\; Gruppe A\n\n• 09:00 - 12:00: Schnittsysteme KG\, Foerster u Schmid
-  (Ort: Bild + Tonschnitt 02 (AW V0107))\n  ↳ Info: fix\; Abhaltung\; Gru
- ppe A\n\n• 09:00 - 12:00: Schnittsysteme KG\, Foerster u Schmid (Ort: Me
- dialab (AW VZG28))\n  ↳ Info: fix\; Abhaltung\; Gruppe B\n\n• 09:00 - 
- 12:00: Schnittsysteme KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 04 (A
- W V0111))\n  ↳ Info: fix\; Abhaltung\; Gruppe A\n\n• 09:00 - 12:00: Sc
- hnittsysteme KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 05 (AW V0113))
- \n  ↳ Info: fix\; Abhaltung\; Gruppe A\n\n• 09:00 - 12:00: Schnittsyst
- eme KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 01 (AW V0105))\n  ↳ I
- nfo: fix\; Abhaltung\; Gruppe A\n\n• 09:00 - 12:00: Schnittsysteme KG\, 
- Foerster u Schmid (Ort: Bild + Tonschnitt 08 (AW V0127))\n  ↳ Info: fix
- \; Abhaltung\; Gruppe A\n\n• 13:00 - 16:00: Schnittsysteme KG\, Foerster
-  u Schmid (Ort: Bild + Tonschnitt 03 (AW V0109))\n  ↳ Info: fix\; Abhalt
- ung\; Gruppe B\n\n• 13:00 - 16:00: Schnittsysteme KG\, Foerster u Schmid
-  (Ort: Bild + Tonschnitt 02 (AW V0107))\n  ↳ Info: fix\; Abhaltung\; Gru
- ppe B\n\n• 13:00 - 16:00: Schnittsysteme KG\, Foerster u Schmid (Ort: Bi
- ld + Tonschnitt 06 (AW V0115))\n  ↳ Info: fix\; Abhaltung\; Gruppe B\n\n
- • 13:00 - 16:00: Schnittsysteme KG\, Foerster u Schmid (Ort: Bild + Tons
- chnitt 05 (AW V0113))\n  ↳ Info: fix\; Abhaltung\; Gruppe B\n\n• 13:00
-  - 16:00: Schnittsysteme KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 01
-  (AW V0105))\n  ↳ Info: fix\; Abhaltung\; Gruppe B\n\n• 13:00 - 16:00:
-  Schnittsysteme KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 07 (AW V011
- 7))\n  ↳ Info: fix\; Abhaltung\; Gruppe B\n\n• 13:00 - 16:00: Schnitts
- ysteme KG\, Foerster u Schmid (Ort: Bild + Tonschnitt 04 (AW V0111))\n  
- ↳ Info: fix\; Abhaltung\; Gruppe B\n\n• 13:00 - 16:00: Schnittsysteme 
- KG\, Foerster u Schmid (Ort: Medialab (AW VZG28))\n  ↳ Info: fix\; Abhal
- tung\; Gruppe A\n\n• 13:00 - 16:00: Schnittsysteme KG\, Foerster u Schmi
- d (Ort: Bild + Tonschnitt 08 (AW V0127))\n  ↳ Info: fix\; Abhaltung\; Gr
- uppe B\n\n• 13:00 - 16:00: Schnittsysteme KG\, Foerster u Schmid (Ort: B
- ild + Tonschnitt 09 (AW V0172))\n  ↳ Info: fix\; Abhaltung\; Gruppe B\n
+DESCRIPTION:- 09:00 - 12:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n
+   Bild + Tonschnitt 09 (AW V0172)\n    ↳ Info: fix\; Abhaltung\; Gruppe 
+ A\n\n- 09:00 - 12:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Bild 
+ + Tonschnitt 07 (AW V0117)\n    ↳ Info: fix\; Abhaltung\; Gruppe A\n\n- 
+ 09:00 - 12:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Bild + Tonsc
+ hnitt 06 (AW V0115)\n    ↳ Info: fix\; Abhaltung\; Gruppe A\n\n- 09:00 -
+  12:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Bild + Tonschnitt 0
+ 3 (AW V0109)\n    ↳ Info: fix\; Abhaltung\; Gruppe A\n\n- 09:00 - 12:00 
+ Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Bild + Tonschnitt 02 (AW V
+ 0107)\n    ↳ Info: fix\; Abhaltung\; Gruppe A\n\n- 09:00 - 12:00 Uhr\n  
+ Schnittsysteme KG\, Foerster u Schmid\n  Medialab (AW VZG28)\n    ↳ Info
+ : fix\; Abhaltung\; Gruppe B\n\n- 09:00 - 12:00 Uhr\n  Schnittsysteme KG\,
+  Foerster u Schmid\n  Bild + Tonschnitt 04 (AW V0111)\n    ↳ Info: fix\;
+  Abhaltung\; Gruppe A\n\n- 09:00 - 12:00 Uhr\n  Schnittsysteme KG\, Foerst
+ er u Schmid\n  Bild + Tonschnitt 05 (AW V0113)\n    ↳ Info: fix\; Abhalt
+ ung\; Gruppe A\n\n- 09:00 - 12:00 Uhr\n  Schnittsysteme KG\, Foerster u Sc
+ hmid\n  Bild + Tonschnitt 01 (AW V0105)\n    ↳ Info: fix\; Abhaltung\; G
+ ruppe A\n\n- 09:00 - 12:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n 
+  Bild + Tonschnitt 08 (AW V0127)\n    ↳ Info: fix\; Abhaltung\; Gruppe A
+ \n\n- 13:00 - 16:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Bild +
+  Tonschnitt 03 (AW V0109)\n    ↳ Info: fix\; Abhaltung\; Gruppe B\n\n- 1
+ 3:00 - 16:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Bild + Tonsch
+ nitt 02 (AW V0107)\n    ↳ Info: fix\; Abhaltung\; Gruppe B\n\n- 13:00 - 
+ 16:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Bild + Tonschnitt 06
+  (AW V0115)\n    ↳ Info: fix\; Abhaltung\; Gruppe B\n\n- 13:00 - 16:00 U
+ hr\n  Schnittsysteme KG\, Foerster u Schmid\n  Bild + Tonschnitt 05 (AW V0
+ 113)\n    ↳ Info: fix\; Abhaltung\; Gruppe B\n\n- 13:00 - 16:00 Uhr\n  S
+ chnittsysteme KG\, Foerster u Schmid\n  Bild + Tonschnitt 01 (AW V0105)\n 
+    ↳ Info: fix\; Abhaltung\; Gruppe B\n\n- 13:00 - 16:00 Uhr\n  Schnitts
+ ysteme KG\, Foerster u Schmid\n  Bild + Tonschnitt 07 (AW V0117)\n    ↳ 
+ Info: fix\; Abhaltung\; Gruppe B\n\n- 13:00 - 16:00 Uhr\n  Schnittsysteme 
+ KG\, Foerster u Schmid\n  Bild + Tonschnitt 04 (AW V0111)\n    ↳ Info: f
+ ix\; Abhaltung\; Gruppe B\n\n- 13:00 - 16:00 Uhr\n  Schnittsysteme KG\, Fo
+ erster u Schmid\n  Medialab (AW VZG28)\n    ↳ Info: fix\; Abhaltung\; Gr
+ uppe A\n\n- 13:00 - 16:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  
+ Bild + Tonschnitt 08 (AW V0127)\n    ↳ Info: fix\; Abhaltung\; Gruppe B
+ \n\n- 13:00 - 16:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Bild +
+  Tonschnitt 09 (AW V0172)\n    ↳ Info: fix\; Abhaltung\; Gruppe B\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 7 Termin(e) (Projekt Montage 01 (BA) PJ\, Palm)
 DTSTART:20261202T070000Z
 DTEND:20261202T203000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 20:30: Pro
- jekt Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 03 (AW V0109))\n  
- ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 20:30: Projekt Montage 01 (BA) 
- PJ\, Palm (Ort: Bild + Tonschnitt 06 (AW V0115))\n  ↳ Info: fix\; Abhalt
- ung\;\n\n• 07:00 - 20:30: Projekt Montage 01 (BA) PJ\, Palm (Ort: Bild +
-  Tonschnitt 07 (AW V0117))\n  ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 2
- 0:30: Projekt Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 04 (AW V01
- 11))\n  ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 20:30: Projekt Montage 
- 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 09 (AW V0172))\n  ↳ Info: fix
- \; Abhaltung\;\n\n• 07:00 - 20:30: Projekt Montage 01 (BA) PJ\, Palm (Or
- t: Bild + Tonschnitt 05 (AW V0113))\n  ↳ Info: fix\; Abhaltung\;\n\n• 
- 07:00 - 20:30: Projekt Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 0
- 8 (AW V0127))\n  ↳ Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 07:00 - 20:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bi
+ ld + Tonschnitt 03 (AW V0109)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 
+ - 20:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 06 (
+ AW V0115)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 20:30 Uhr\n  Proje
+ kt Montage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 07 (AW V0117)\n    ↳ I
+ nfo: fix\; Abhaltung\;\n\n- 07:00 - 20:30 Uhr\n  Projekt Montage 01 (BA) P
+ J\, Palm\n  Bild + Tonschnitt 04 (AW V0111)\n    ↳ Info: fix\; Abhaltung
+ \;\n\n- 07:00 - 20:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bild + T
+ onschnitt 09 (AW V0172)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 20:3
+ 0 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 05 (AW V01
+ 13)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 20:30 Uhr\n  Projekt Mon
+ tage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 08 (AW V0127)\n    ↳ Info: f
+ ix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 7 Termin(e) (Projekt Montage 01 (BA) PJ\, Palm)
 DTSTART:20261203T070000Z
 DTEND:20261203T203000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 20:30: Pro
- jekt Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 04 (AW V0111))\n  
- ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 20:30: Projekt Montage 01 (BA) 
- PJ\, Palm (Ort: Bild + Tonschnitt 06 (AW V0115))\n  ↳ Info: fix\; Abhalt
- ung\;\n\n• 07:00 - 20:30: Projekt Montage 01 (BA) PJ\, Palm (Ort: Bild +
-  Tonschnitt 09 (AW V0172))\n  ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 2
- 0:30: Projekt Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 08 (AW V01
- 27))\n  ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 20:30: Projekt Montage 
- 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 07 (AW V0117))\n  ↳ Info: fix
- \; Abhaltung\;\n\n• 07:00 - 20:30: Projekt Montage 01 (BA) PJ\, Palm (Or
- t: Bild + Tonschnitt 03 (AW V0109))\n  ↳ Info: fix\; Abhaltung\;\n\n• 
- 07:00 - 20:30: Projekt Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 0
- 5 (AW V0113))\n  ↳ Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 07:00 - 20:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bi
+ ld + Tonschnitt 04 (AW V0111)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 
+ - 20:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 06 (
+ AW V0115)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 20:30 Uhr\n  Proje
+ kt Montage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 09 (AW V0172)\n    ↳ I
+ nfo: fix\; Abhaltung\;\n\n- 07:00 - 20:30 Uhr\n  Projekt Montage 01 (BA) P
+ J\, Palm\n  Bild + Tonschnitt 08 (AW V0127)\n    ↳ Info: fix\; Abhaltung
+ \;\n\n- 07:00 - 20:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bild + T
+ onschnitt 07 (AW V0117)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 20:3
+ 0 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 03 (AW V01
+ 09)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 20:30 Uhr\n  Projekt Mon
+ tage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 05 (AW V0113)\n    ↳ Info: f
+ ix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 7 Termin(e) (Projekt Montage 01 (BA) PJ\, Palm)
 DTSTART:20261204T070000Z
 DTEND:20261204T203000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 20:30: Pro
- jekt Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 03 (AW V0109))\n  
- ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 20:30: Projekt Montage 01 (BA) 
- PJ\, Palm (Ort: Bild + Tonschnitt 05 (AW V0113))\n  ↳ Info: fix\; Abhalt
- ung\;\n\n• 07:00 - 20:30: Projekt Montage 01 (BA) PJ\, Palm (Ort: Bild +
-  Tonschnitt 08 (AW V0127))\n  ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 2
- 0:30: Projekt Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 09 (AW V01
- 72))\n  ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 20:30: Projekt Montage 
- 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 04 (AW V0111))\n  ↳ Info: fix
- \; Abhaltung\;\n\n• 07:00 - 20:30: Projekt Montage 01 (BA) PJ\, Palm (Or
- t: Bild + Tonschnitt 06 (AW V0115))\n  ↳ Info: fix\; Abhaltung\;\n\n• 
- 07:00 - 20:30: Projekt Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 0
- 7 (AW V0117))\n  ↳ Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 07:00 - 20:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bi
+ ld + Tonschnitt 03 (AW V0109)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 
+ - 20:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 05 (
+ AW V0113)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 20:30 Uhr\n  Proje
+ kt Montage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 08 (AW V0127)\n    ↳ I
+ nfo: fix\; Abhaltung\;\n\n- 07:00 - 20:30 Uhr\n  Projekt Montage 01 (BA) P
+ J\, Palm\n  Bild + Tonschnitt 09 (AW V0172)\n    ↳ Info: fix\; Abhaltung
+ \;\n\n- 07:00 - 20:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bild + T
+ onschnitt 04 (AW V0111)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 20:3
+ 0 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 06 (AW V01
+ 15)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 20:30 Uhr\n  Projekt Mon
+ tage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 07 (AW V0117)\n    ↳ Info: f
+ ix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 7 Termin(e) (Projekt Montage 01 (BA) PJ\, Palm)
 DTSTART:20261205T070000Z
 DTEND:20261205T163000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 16:30: Pro
- jekt Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 05 (AW V0113))\n  
- ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 16:30: Projekt Montage 01 (BA) 
- PJ\, Palm (Ort: Bild + Tonschnitt 07 (AW V0117))\n  ↳ Info: fix\; Abhalt
- ung\;\n\n• 07:00 - 16:30: Projekt Montage 01 (BA) PJ\, Palm (Ort: Bild +
-  Tonschnitt 06 (AW V0115))\n  ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 1
- 6:30: Projekt Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 09 (AW V01
- 72))\n  ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 16:30: Projekt Montage 
- 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 04 (AW V0111))\n  ↳ Info: fix
- \; Abhaltung\;\n\n• 07:00 - 16:30: Projekt Montage 01 (BA) PJ\, Palm (Or
- t: Bild + Tonschnitt 03 (AW V0109))\n  ↳ Info: fix\; Abhaltung\;\n\n• 
- 07:00 - 16:30: Projekt Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 0
- 8 (AW V0127))\n  ↳ Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 07:00 - 16:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bi
+ ld + Tonschnitt 05 (AW V0113)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 
+ - 16:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 07 (
+ AW V0117)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 16:30 Uhr\n  Proje
+ kt Montage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 06 (AW V0115)\n    ↳ I
+ nfo: fix\; Abhaltung\;\n\n- 07:00 - 16:30 Uhr\n  Projekt Montage 01 (BA) P
+ J\, Palm\n  Bild + Tonschnitt 09 (AW V0172)\n    ↳ Info: fix\; Abhaltung
+ \;\n\n- 07:00 - 16:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bild + T
+ onschnitt 04 (AW V0111)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 16:3
+ 0 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 03 (AW V01
+ 09)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 16:30 Uhr\n  Projekt Mon
+ tage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 08 (AW V0127)\n    ↳ Info: f
+ ix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 8 Termin(e) (Projekt Montage 01 (BA) PJ\, Palm)
 DTSTART:20261207T070000Z
 DTEND:20261207T203000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 20:30: Pro
- jekt Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 02 (AW V0107))\n  
- ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 20:30: Projekt Montage 01 (BA) 
- PJ\, Palm (Ort: Bild + Tonschnitt 08 (AW V0127))\n  ↳ Info: fix\; Abhalt
- ung\;\n\n• 07:00 - 20:30: Projekt Montage 01 (BA) PJ\, Palm (Ort: Bild +
-  Tonschnitt 05 (AW V0113))\n  ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 2
- 0:30: Projekt Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 09 (AW V01
- 72))\n  ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 20:30: Projekt Montage 
- 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 06 (AW V0115))\n  ↳ Info: fix
- \; Abhaltung\;\n\n• 07:00 - 20:30: Projekt Montage 01 (BA) PJ\, Palm (Or
- t: Bild + Tonschnitt 07 (AW V0117))\n  ↳ Info: fix\; Abhaltung\;\n\n• 
- 07:00 - 20:30: Projekt Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 0
- 4 (AW V0111))\n  ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 20:30: Projekt
-  Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 03 (AW V0109))\n  ↳ I
- nfo: fix\; Abhaltung\;\n
+DESCRIPTION:- 07:00 - 20:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bi
+ ld + Tonschnitt 02 (AW V0107)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 
+ - 20:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 08 (
+ AW V0127)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 20:30 Uhr\n  Proje
+ kt Montage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 05 (AW V0113)\n    ↳ I
+ nfo: fix\; Abhaltung\;\n\n- 07:00 - 20:30 Uhr\n  Projekt Montage 01 (BA) P
+ J\, Palm\n  Bild + Tonschnitt 09 (AW V0172)\n    ↳ Info: fix\; Abhaltung
+ \;\n\n- 07:00 - 20:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bild + T
+ onschnitt 06 (AW V0115)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 20:3
+ 0 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 07 (AW V01
+ 17)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 20:30 Uhr\n  Projekt Mon
+ tage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 04 (AW V0111)\n    ↳ Info: f
+ ix\; Abhaltung\;\n\n- 07:00 - 20:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Pa
+ lm\n  Bild + Tonschnitt 03 (AW V0109)\n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 7 Termin(e) (Projekt Montage 01 (BA) PJ\, Palm)
 DTSTART:20261209T070000Z
 DTEND:20261209T203000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 07:00 - 20:30: Pro
- jekt Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 07 (AW V0117))\n  
- ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 20:30: Projekt Montage 01 (BA) 
- PJ\, Palm (Ort: Bild + Tonschnitt 06 (AW V0115))\n  ↳ Info: fix\; Abhalt
- ung\;\n\n• 07:00 - 20:30: Projekt Montage 01 (BA) PJ\, Palm (Ort: Bild +
-  Tonschnitt 04 (AW V0111))\n  ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 2
- 0:30: Projekt Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 09 (AW V01
- 72))\n  ↳ Info: fix\; Abhaltung\;\n\n• 07:00 - 20:30: Projekt Montage 
- 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 03 (AW V0109))\n  ↳ Info: fix
- \; Abhaltung\;\n\n• 07:00 - 20:30: Projekt Montage 01 (BA) PJ\, Palm (Or
- t: Bild + Tonschnitt 05 (AW V0113))\n  ↳ Info: fix\; Abhaltung\;\n\n• 
- 07:00 - 20:30: Projekt Montage 01 (BA) PJ\, Palm (Ort: Bild + Tonschnitt 0
- 8 (AW V0127))\n  ↳ Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 07:00 - 20:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bi
+ ld + Tonschnitt 07 (AW V0117)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 
+ - 20:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 06 (
+ AW V0115)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 20:30 Uhr\n  Proje
+ kt Montage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 04 (AW V0111)\n    ↳ I
+ nfo: fix\; Abhaltung\;\n\n- 07:00 - 20:30 Uhr\n  Projekt Montage 01 (BA) P
+ J\, Palm\n  Bild + Tonschnitt 09 (AW V0172)\n    ↳ Info: fix\; Abhaltung
+ \;\n\n- 07:00 - 20:30 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bild + T
+ onschnitt 03 (AW V0109)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 20:3
+ 0 Uhr\n  Projekt Montage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 05 (AW V01
+ 13)\n    ↳ Info: fix\; Abhaltung\;\n\n- 07:00 - 20:30 Uhr\n  Projekt Mon
+ tage 01 (BA) PJ\, Palm\n  Bild + Tonschnitt 08 (AW V0127)\n    ↳ Info: f
+ ix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 1 Termin(e) (Montage (BA)\, Semesterstufe 01 KK\, Palm)
 DTSTART:20261210T080000Z
 DTEND:20261210T173000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:00 - 17:30: Mon
- tage (BA)\, Semesterstufe 01 KK\, Palm (Ort: Arthouse-Kino (AW VEG06))\n  
- ↳ Info: fix\; Abhaltung\; Screening & Diskussion Dokumentarische Übung 
- 09:00 - 13:00 Gruppe A 14.00 - 18:00 Gruppe B\n
+DESCRIPTION:- 08:00 - 17:30 Uhr\n  Montage (BA)\, Semesterstufe 01 KK\, Pa
+ lm\n  Arthouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung\; Screening 
+ & Diskussion Dokumentarische Übung 09:00 - 13:00 Gruppe A 14.00 - 18:00 G
+ ruppe B\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Grundlagen der Produktion 01 SU\, Kitzberger
   u Pichler\, Ge...)
 DTSTART:20261211T083000Z
 DTEND:20261211T160000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 11:00: Gru
- ndlagen der Produktion 01 SU\, Kitzberger u Pichler (Ort: Seminarraum 1 (A
- W VZG24))\n  ↳ Info: fix\; Abhaltung\;\n\n• 12:00 - 16:00: Gestaltungs
- kriterien der Regiearbeit 01 SU\, Canaval (Ort: Seminarraum 1 (AW VZG24))
- \n  ↳ Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 08:30 - 11:00 Uhr\n  Grundlagen der Produktion 01 SU\, Kitzb
+ erger u Pichler\n  Seminarraum 1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung
+ \;\n\n- 12:00 - 16:00 Uhr\n  Gestaltungskriterien der Regiearbeit 01 SU\, 
+ Canaval\n  Seminarraum 1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Bildgestaltung 01 KG\, Benesch\, Grundlagen 
  der Kameratechn...)
 DTSTART:20261214T080000Z
 DTEND:20261214T160000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:00 - 12:00: Bil
- dgestaltung 01 KG\, Benesch (Ort: Kodak-Kino - Filmstudio (AW G0114))\n  
- ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 16:00: Grundlagen der Kameratec
- hnik 01 KG\, Pieta Jorge (Ort: Kodak-Kino - Filmstudio (AW G0114))\n  ↳ 
- Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 08:00 - 12:00 Uhr\n  Bildgestaltung 01 KG\, Benesch\n  Kodak
+ -Kino - Filmstudio (AW G0114)\n    ↳ Info: fix\; Abhaltung\;\n\n- 13:00 
+ - 16:00 Uhr\n  Grundlagen der Kameratechnik 01 KG\, Pieta Jorge\n  Kodak-K
+ ino - Filmstudio (AW G0114)\n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 8 Termin(e) (Buch und Dramaturgie (BA)\, Semesterstufe 01
   KK\, Resetarits)
 DTSTART:20261215T083000Z
 DTEND:20261215T150000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 12:00: Buc
- h und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: Seminarrau
- m 3 (AW VZG34))\n  ↳ Info: fix\; Abhaltung\;\n\n• 08:30 - 12:00: Buch 
- und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: Buch + Drama
- turgie 1 (AW V0135))\n  ↳ Info: fix\; Abhaltung\;\n\n• 08:30 - 12:00: 
- Buch und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: Bibliot
- hek (AW V0131))\n  ↳ Info: fix\; Abhaltung\;\n\n• 08:30 - 12:00: Buch 
- und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: Buch + Drama
- turgie 2 (AW V0139))\n  ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 15:00: 
- Buch und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: Buch + 
- Dramaturgie 1 (AW V0135))\n  ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 15
- :00: Buch und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: Se
- minarraum 3 (AW VZG34))\n  ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 15:0
- 0: Buch und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: Bibl
- iothek (AW V0131))\n  ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 15:00: Bu
- ch und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: Buch + Dr
- amaturgie 2 (AW V0139))\n  ↳ Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 08:30 - 12:00 Uhr\n  Buch und Dramaturgie (BA)\, Semesterstu
+ fe 01 KK\, Resetarits\n  Seminarraum 3 (AW VZG34)\n    ↳ Info: fix\; Abh
+ altung\;\n\n- 08:30 - 12:00 Uhr\n  Buch und Dramaturgie (BA)\, Semesterstu
+ fe 01 KK\, Resetarits\n  Buch + Dramaturgie 1 (AW V0135)\n    ↳ Info: fi
+ x\; Abhaltung\;\n\n- 08:30 - 12:00 Uhr\n  Buch und Dramaturgie (BA)\, Seme
+ sterstufe 01 KK\, Resetarits\n  Bibliothek (AW V0131)\n    ↳ Info: fix\;
+  Abhaltung\;\n\n- 08:30 - 12:00 Uhr\n  Buch und Dramaturgie (BA)\, Semeste
+ rstufe 01 KK\, Resetarits\n  Buch + Dramaturgie 2 (AW V0139)\n    ↳ Info
+ : fix\; Abhaltung\;\n\n- 13:00 - 15:00 Uhr\n  Buch und Dramaturgie (BA)\, 
+ Semesterstufe 01 KK\, Resetarits\n  Buch + Dramaturgie 1 (AW V0135)\n    
+ ↳ Info: fix\; Abhaltung\;\n\n- 13:00 - 15:00 Uhr\n  Buch und Dramaturgie
+  (BA)\, Semesterstufe 01 KK\, Resetarits\n  Seminarraum 3 (AW VZG34)\n    
+ ↳ Info: fix\; Abhaltung\;\n\n- 13:00 - 15:00 Uhr\n  Buch und Dramaturgie
+  (BA)\, Semesterstufe 01 KK\, Resetarits\n  Bibliothek (AW V0131)\n    ↳
+  Info: fix\; Abhaltung\;\n\n- 13:00 - 15:00 Uhr\n  Buch und Dramaturgie (B
+ A)\, Semesterstufe 01 KK\, Resetarits\n  Buch + Dramaturgie 2 (AW V0139)\n
+     ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Praktische Filmdramaturgie 01 SU\, Meisl\, R
  egieseminar 01 ...)
 DTSTART:20261216T090000Z
 DTEND:20261216T170000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 09:00 - 12:30: Pra
- ktische Filmdramaturgie 01 SU\, Meisl (Ort: Sitzungszimmer (AW V0102))\n  
- ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 17:00: Regieseminar 01 SU\, Hit
- z (Ort: Kodak-Kino - Filmstudio (AW G0114))\n  ↳ Info: fix\; Abhaltung\;
- \n
+DESCRIPTION:- 09:00 - 12:30 Uhr\n  Praktische Filmdramaturgie 01 SU\, Meis
+ l\n  Sitzungszimmer (AW V0102)\n    ↳ Info: fix\; Abhaltung\;\n\n- 13:00
+  - 17:00 Uhr\n  Regieseminar 01 SU\, Hitz\n  Kodak-Kino - Filmstudio (AW G
+ 0114)\n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Grundlagen der Filmtongestaltung 01 SU\, Mos
  ser\, Schnittsy...)
 DTSTART:20261217T090000Z
 DTEND:20261217T160000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 09:00 - 12:00: Gru
- ndlagen der Filmtongestaltung 01 SU\, Mosser (Ort: Arthouse-Kino (AW VEG06
- ))\n  ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 16:00: Schnittsysteme KG
- \, Foerster u Schmid (Ort: Medialab (AW VZG28))\n  ↳ Info: fix\; Abhaltu
- ng\;\n
+DESCRIPTION:- 09:00 - 12:00 Uhr\n  Grundlagen der Filmtongestaltung 01 SU
+ \, Mosser\n  Arthouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung\;\n\n
+ - 13:00 - 16:00 Uhr\n  Schnittsysteme KG\, Foerster u Schmid\n  Medialab (
+ AW VZG28)\n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 1 Termin(e) (Grundlagen der Produktion 01 SU\, Kitzberger
   u Pichler)
 DTSTART:20261218T083000Z
 DTEND:20261218T110000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 11:00: Gru
- ndlagen der Produktion 01 SU\, Kitzberger u Pichler (Ort: Seminarraum 1 (A
- W VZG24))\n  ↳ Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 08:30 - 11:00 Uhr\n  Grundlagen der Produktion 01 SU\, Kitzb
+ erger u Pichler\n  Seminarraum 1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung
+ \;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Grundlagen der Montage 01 SE\, Palm\, Einfü
  hrung in die Med...)
 DTSTART:20270107T083000Z
 DTEND:20270107T170000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 12:00: Gru
- ndlagen der Montage 01 SE\, Palm (Ort: Arthouse-Kino (AW VEG06))\n  ↳ In
- fo: fix\; Abhaltung\;\n\n• 13:00 - 17:00: Einführung in die Medien- und
-  Filmwissenschaft SE\, Parth (Ort: Arthouse-Kino (AW VEG06))\n  ↳ Info: 
- fix\; Abhaltung\;\n
+DESCRIPTION:- 08:30 - 12:00 Uhr\n  Grundlagen der Montage 01 SE\, Palm\n  
+ Arthouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung\;\n\n- 13:00 - 17:
+ 00 Uhr\n  Einführung in die Medien- und Filmwissenschaft SE\, Parth\n  Ar
+ thouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Grundlagen der Produktion 01 SU\, Kitzberger
   u Pichler\, Sc...)
 DTSTART:20270108T083000Z
 DTEND:20270108T140000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 11:00: Gru
- ndlagen der Produktion 01 SU\, Kitzberger u Pichler (Ort: Seminarraum 1 (A
- W VZG24))\n  ↳ Info: fix\; Abhaltung\;\n\n• 12:00 - 14:00: Schulproduk
- tion 01 KK\, Macher (Ort: Seminarraum 1 (AW VZG24))\n  ↳ Info: fix\; Abh
- altung\; gemeinsam mit zkF Produktion\, Feedback zu den Drehs\, Vorschau a
- uf das SoSe\n
+DESCRIPTION:- 08:30 - 11:00 Uhr\n  Grundlagen der Produktion 01 SU\, Kitzb
+ erger u Pichler\n  Seminarraum 1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung
+ \;\n\n- 12:00 - 14:00 Uhr\n  Schulproduktion 01 KK\, Macher\n  Seminarraum
+  1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung\; gemeinsam mit zkF Produktio
+ n\, Feedback zu den Drehs\, Vorschau auf das SoSe\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 5 Termin(e) (Buch und Dramaturgie (BA)\, Semesterstufe 01
   KK\, Resetarits)
 DTSTART:20270111T083000Z
 DTEND:20270111T130000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 10:00: Buc
- h und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: Sitzungszi
- mmer (AW V0102))\n  ↳ Info: fix\; Abhaltung\; Buch Woche\n\n• 08:30 - 
- 13:00: Buch und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: 
- Sitzungszimmer (AW V0102))\n  ↳ Info: fix\; Abhaltung\; Buch Woche\n\n
- • 08:30 - 13:00: Buch und Dramaturgie (BA)\, Semesterstufe 01 KK\, Reset
- arits (Ort: Buch + Dramaturgie 2 (AW V0139))\n  ↳ Info: fix\; Abhaltung
- \; Buch Woche\n\n• 08:30 - 13:00: Buch und Dramaturgie (BA)\, Semesterst
- ufe 01 KK\, Resetarits (Ort: Buch + Dramaturgie 1 (AW V0135))\n  ↳ Info:
-  fix\; Abhaltung\; Buch Woche\n\n• 08:30 - 13:00: Buch und Dramaturgie (
- BA)\, Semesterstufe 01 KK\, Resetarits (Ort: Bibliothek (AW V0131))\n  ↳
-  Info: fix\; Abhaltung\; Buch Woche\n
+DESCRIPTION:- 08:30 - 10:00 Uhr\n  Buch und Dramaturgie (BA)\, Semesterstu
+ fe 01 KK\, Resetarits\n  Sitzungszimmer (AW V0102)\n    ↳ Info: fix\; Ab
+ haltung\; Buch Woche\n\n- 08:30 - 13:00 Uhr\n  Buch und Dramaturgie (BA)\,
+  Semesterstufe 01 KK\, Resetarits\n  Sitzungszimmer (AW V0102)\n    ↳ In
+ fo: fix\; Abhaltung\; Buch Woche\n\n- 08:30 - 13:00 Uhr\n  Buch und Dramat
+ urgie (BA)\, Semesterstufe 01 KK\, Resetarits\n  Buch + Dramaturgie 2 (AW 
+ V0139)\n    ↳ Info: fix\; Abhaltung\; Buch Woche\n\n- 08:30 - 13:00 Uhr
+ \n  Buch und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits\n  Buch +
+  Dramaturgie 1 (AW V0135)\n    ↳ Info: fix\; Abhaltung\; Buch Woche\n\n-
+  08:30 - 13:00 Uhr\n  Buch und Dramaturgie (BA)\, Semesterstufe 01 KK\, Re
+ setarits\n  Bibliothek (AW V0131)\n    ↳ Info: fix\; Abhaltung\; Buch Wo
+ che\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 1 Termin(e) (Buch und Dramaturgie (BA)\, Semesterstufe 01
   KK\, Resetarits)
 DTSTART:20270112T080000Z
 DTEND:20270112T190000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:00 - 19:00: Buc
- h und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: Ort noch n
- icht bekannt.)\n  ↳ Info: fix\; Abhaltung\; Schreibzeit\n
+DESCRIPTION:- 08:00 - 19:00 Uhr\n  Buch und Dramaturgie (BA)\, Semesterstu
+ fe 01 KK\, Resetarits\n  Ort noch nicht bekannt.\n    ↳ Info: fix\; Abha
+ ltung\; Schreibzeit\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 4 Termin(e) (Buch und Dramaturgie (BA)\, Semesterstufe 01
   KK\, Resetarits)
 DTSTART:20270113T083000Z
 DTEND:20270113T130000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 13:00: Buc
- h und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: Seminarrau
- m 1 (AW VZG24))\n  ↳ Info: fix\; Abhaltung\; Buch Woche\n\n• 08:30 - 1
- 3:00: Buch und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: B
- ibliothek (AW V0131))\n  ↳ Info: fix\; Abhaltung\; Buch Woche\n\n• 08:
- 30 - 13:00: Buch und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (
- Ort: Buch + Dramaturgie 1 (AW V0135))\n  ↳ Info: fix\; Abhaltung\; Buch 
- Woche\n\n• 08:30 - 13:00: Buch und Dramaturgie (BA)\, Semesterstufe 01 K
- K\, Resetarits (Ort: Buch + Dramaturgie 2 (AW V0139))\n  ↳ Info: fix\; A
- bhaltung\; Buch Woche\n
+DESCRIPTION:- 08:30 - 13:00 Uhr\n  Buch und Dramaturgie (BA)\, Semesterstu
+ fe 01 KK\, Resetarits\n  Seminarraum 1 (AW VZG24)\n    ↳ Info: fix\; Abh
+ altung\; Buch Woche\n\n- 08:30 - 13:00 Uhr\n  Buch und Dramaturgie (BA)\, 
+ Semesterstufe 01 KK\, Resetarits\n  Bibliothek (AW V0131)\n    ↳ Info: f
+ ix\; Abhaltung\; Buch Woche\n\n- 08:30 - 13:00 Uhr\n  Buch und Dramaturgie
+  (BA)\, Semesterstufe 01 KK\, Resetarits\n  Buch + Dramaturgie 1 (AW V0135
+ )\n    ↳ Info: fix\; Abhaltung\; Buch Woche\n\n- 08:30 - 13:00 Uhr\n  Bu
+ ch und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits\n  Buch + Drama
+ turgie 2 (AW V0139)\n    ↳ Info: fix\; Abhaltung\; Buch Woche\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 1 Termin(e) (Buch und Dramaturgie (BA)\, Semesterstufe 01
   KK\, Resetarits)
 DTSTART:20270114T080000Z
 DTEND:20270114T190000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:00 - 19:00: Buc
- h und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: Ort noch n
- icht bekannt.)\n  ↳ Info: fix\; Abhaltung\; Schreibzeit\n
+DESCRIPTION:- 08:00 - 19:00 Uhr\n  Buch und Dramaturgie (BA)\, Semesterstu
+ fe 01 KK\, Resetarits\n  Ort noch nicht bekannt.\n    ↳ Info: fix\; Abha
+ ltung\; Schreibzeit\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 5 Termin(e) (Buch und Dramaturgie (BA)\, Semesterstufe 01
   KK\, Resetarits)
 DTSTART:20270115T083000Z
 DTEND:20270115T160000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 13:00: Buc
- h und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits (Ort: Buch + Dra
- maturgie 1 (AW V0135))\n  ↳ Info: fix\; Abhaltung\; Buch Woche\n\n• 08
- :30 - 13:00: Buch und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits 
- (Ort: Bibliothek (AW V0131))\n  ↳ Info: fix\; Abhaltung\; Buch Woche\n\n
- • 08:30 - 13:00: Buch und Dramaturgie (BA)\, Semesterstufe 01 KK\, Reset
- arits (Ort: Seminarraum 3 (AW VZG34))\n  ↳ Info: fix\; Abhaltung\; Buch 
- Woche\n\n• 08:30 - 13:00: Buch und Dramaturgie (BA)\, Semesterstufe 01 K
- K\, Resetarits (Ort: Buch + Dramaturgie 2 (AW V0139))\n  ↳ Info: fix\; A
- bhaltung\; Buch Woche\n\n• 13:00 - 16:00: Buch und Dramaturgie (BA)\, Se
- mesterstufe 01 KK\, Resetarits (Ort: Sitzungszimmer (AW V0102))\n  ↳ Inf
- o: fix\; Abhaltung\; Buch Woche\n
+DESCRIPTION:- 08:30 - 13:00 Uhr\n  Buch und Dramaturgie (BA)\, Semesterstu
+ fe 01 KK\, Resetarits\n  Buch + Dramaturgie 1 (AW V0135)\n    ↳ Info: fi
+ x\; Abhaltung\; Buch Woche\n\n- 08:30 - 13:00 Uhr\n  Buch und Dramaturgie 
+ (BA)\, Semesterstufe 01 KK\, Resetarits\n  Bibliothek (AW V0131)\n    ↳ 
+ Info: fix\; Abhaltung\; Buch Woche\n\n- 08:30 - 13:00 Uhr\n  Buch und Dram
+ aturgie (BA)\, Semesterstufe 01 KK\, Resetarits\n  Seminarraum 3 (AW VZG34
+ )\n    ↳ Info: fix\; Abhaltung\; Buch Woche\n\n- 08:30 - 13:00 Uhr\n  Bu
+ ch und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetarits\n  Buch + Drama
+ turgie 2 (AW V0139)\n    ↳ Info: fix\; Abhaltung\; Buch Woche\n\n- 13:00
+  - 16:00 Uhr\n  Buch und Dramaturgie (BA)\, Semesterstufe 01 KK\, Resetari
+ ts\n  Sitzungszimmer (AW V0102)\n    ↳ Info: fix\; Abhaltung\; Buch Woch
+ e\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Bildgestaltung 01 KG\, Benesch\, Grundlagen 
  der Kameratechn...)
 DTSTART:20270118T080000Z
 DTEND:20270118T160000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:00 - 12:00: Bil
- dgestaltung 01 KG\, Benesch (Ort: Kleines Studio - Filmstudio (AW GEG09))
- \n  ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 16:00: Grundlagen der Kamer
- atechnik 01 KG\, Pieta Jorge (Ort: Kleines Studio - Filmstudio (AW GEG09))
- \n  ↳ Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 08:00 - 12:00 Uhr\n  Bildgestaltung 01 KG\, Benesch\n  Klein
+ es Studio - Filmstudio (AW GEG09)\n    ↳ Info: fix\; Abhaltung\;\n\n- 13
+ :00 - 16:00 Uhr\n  Grundlagen der Kameratechnik 01 KG\, Pieta Jorge\n  Kle
+ ines Studio - Filmstudio (AW GEG09)\n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 4 Termin(e) (O-Ton 01 KK\, Franck\, Grundlagen Digitale F
  ilm- und Medien...)
 DTSTART:20270119T090000Z
 DTEND:20270119T160000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 09:00 - 12:00: O-T
- on 01 KK\, Franck (Ort: Kleines Studio - Filmstudio (AW GEG09))\n  ↳ Inf
- o: fix\; Abhaltung\; Gruppe 2\n\n• 09:00 - 11:00: Grundlagen Digitale Fi
- lm- und Medientechnik 01 SU\, Kunz (Ort: Medialab (AW VZG28))\n  ↳ Info:
-  fix\; Abhaltung\; Gruppe 1\n\n• 13:00 - 15:00: Grundlagen Digitale Film
- - und Medientechnik 01 SU\, Kunz (Ort: Medialab (AW VZG28))\n  ↳ Info: f
- ix\; Abhaltung\; Gruppe 2\n\n• 13:00 - 16:00: O-Ton 01 KK\, Franck (Ort:
-  Kleines Studio - Filmstudio (AW GEG09))\n  ↳ Info: fix\; Abhaltung\; Gr
- uppe 1\n
+DESCRIPTION:- 09:00 - 12:00 Uhr\n  O-Ton 01 KK\, Franck\n  Kleines Studio 
+ - Filmstudio (AW GEG09)\n    ↳ Info: fix\; Abhaltung\; Gruppe 2\n\n- 09:
+ 00 - 11:00 Uhr\n  Grundlagen Digitale Film- und Medientechnik 01 SU\, Kunz
+ \n  Medialab (AW VZG28)\n    ↳ Info: fix\; Abhaltung\; Gruppe 1\n\n- 13:
+ 00 - 15:00 Uhr\n  Grundlagen Digitale Film- und Medientechnik 01 SU\, Kunz
+ \n  Medialab (AW VZG28)\n    ↳ Info: fix\; Abhaltung\; Gruppe 2\n\n- 13:
+ 00 - 16:00 Uhr\n  O-Ton 01 KK\, Franck\n  Kleines Studio - Filmstudio (AW 
+ GEG09)\n    ↳ Info: fix\; Abhaltung\; Gruppe 1\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Praktische Filmdramaturgie 01 SU\, Meisl\, G
  rundlagen filmi...)
 DTSTART:20270120T083000Z
 DTEND:20270120T160000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 12:00: Pra
- ktische Filmdramaturgie 01 SU\, Meisl (Ort: Kodak-Kino - Filmstudio (AW G0
- 114))\n  ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 16:00: Grundlagen film
- ischen Erzählens 01 SE\, Pretterhofer (Ort: Kodak-Kino - Filmstudio (AW G
- 0114))\n  ↳ Info: fix\; Abhaltung\; Inspirationsvorlesung\n\n• 13:00 -
-  16:00: Einführung in die Medien- und Filmwissenschaft SE\, Parth (Ort: K
- odak-Kino - Filmstudio (AW G0114))\n  ↳ Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 08:30 - 12:00 Uhr\n  Praktische Filmdramaturgie 01 SU\, Meis
+ l\n  Kodak-Kino - Filmstudio (AW G0114)\n    ↳ Info: fix\; Abhaltung\;\n
+ \n- 13:00 - 16:00 Uhr\n  Grundlagen filmischen Erzählens 01 SE\, Pretterh
+ ofer\n  Kodak-Kino - Filmstudio (AW G0114)\n    ↳ Info: fix\; Abhaltung
+ \; Inspirationsvorlesung\n\n- 13:00 - 16:00 Uhr\n  Einführung in die Medi
+ en- und Filmwissenschaft SE\, Parth\n  Kodak-Kino - Filmstudio (AW G0114)
+ \n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Grundlagen der Montage 01 SE\, Palm\, Grundl
  agen der Filmto...)
 DTSTART:20270121T083000Z
 DTEND:20270121T160000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 12:00: Gru
- ndlagen der Montage 01 SE\, Palm (Ort: Seminarraum 1 (AW VZG24))\n  ↳ In
- fo: fix\; Abhaltung\;\n\n• 13:00 - 16:00: Grundlagen der Filmtongestaltu
- ng 01 SU\, Mosser (Ort: Arthouse-Kino (AW VEG06))\n  ↳ Info: fix\; Abhal
- tung\;\n
+DESCRIPTION:- 08:30 - 12:00 Uhr\n  Grundlagen der Montage 01 SE\, Palm\n  
+ Seminarraum 1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung\;\n\n- 13:00 - 16:
+ 00 Uhr\n  Grundlagen der Filmtongestaltung 01 SU\, Mosser\n  Arthouse-Kino
+  (AW VEG06)\n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Grundlagen der Produktion 01 SU\, Kitzberger
   u Pichler\, Sc...)
 DTSTART:20270122T083000Z
 DTEND:20270122T150000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 11:00: Gru
- ndlagen der Produktion 01 SU\, Kitzberger u Pichler (Ort: Seminarraum 1 (A
- W VZG24))\n  ↳ Info: fix\; Abhaltung\;\n\n• 12:00 - 15:00: Schulproduk
- tion 01 KK\, Macher (Ort: Seminarraum 1 (AW VZG24))\n  ↳ Info: fix\; Abh
- altung\; Aufgabenstellung SoSe mit allen zkFs\, Termine und Teams\n
+DESCRIPTION:- 08:30 - 11:00 Uhr\n  Grundlagen der Produktion 01 SU\, Kitzb
+ erger u Pichler\n  Seminarraum 1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung
+ \;\n\n- 12:00 - 15:00 Uhr\n  Schulproduktion 01 KK\, Macher\n  Seminarraum
+  1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung\; Aufgabenstellung SoSe mit a
+ llen zkFs\, Termine und Teams\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Gestaltungskriterien der Regiearbeit 01 SU\,
   Canaval\, Regi...)
 DTSTART:20270127T080000Z
 DTEND:20270127T170000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:00 - 12:00: Ges
- taltungskriterien der Regiearbeit 01 SU\, Canaval (Ort: Arthouse-Kino (AW 
- VEG06))\n  ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 17:00: Regie (BA)\, 
- Semesterstufe 01 KK\, Albert (Ort: Arthouse-Kino (AW VEG06))\n  ↳ Info: 
- fix\; Abhaltung\; Unterricht mit Fred Kelemen\n
+DESCRIPTION:- 08:00 - 12:00 Uhr\n  Gestaltungskriterien der Regiearbeit 01
+  SU\, Canaval\n  Arthouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung\;
+ \n\n- 13:00 - 17:00 Uhr\n  Regie (BA)\, Semesterstufe 01 KK\, Albert\n  Ar
+ thouse-Kino (AW VEG06)\n    ↳ Info: fix\; Abhaltung\; Unterricht mit Fre
+ d Kelemen\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Grundlagen der Filmtongestaltung 01 SU\, Mos
  ser\, Einführun...)
 DTSTART:20270128T083000Z
 DTEND:20270128T170000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 11:30: Gru
- ndlagen der Filmtongestaltung 01 SU\, Mosser (Ort: Seminarraum 1 (AW VZG24
- ))\n  ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 17:00: Einführung in die
-  Medien- und Filmwissenschaft SE\, Parth (Ort: Seminarraum 1 (AW VZG24))\n
-   ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 17:00: Grundlagen filmischen 
- Erzählens 01 SE\, Pretterhofer (Ort: Seminarraum 1 (AW VZG24))\n  ↳ Inf
- o: fix\; Abhaltung\;\n
+DESCRIPTION:- 08:30 - 11:30 Uhr\n  Grundlagen der Filmtongestaltung 01 SU
+ \, Mosser\n  Seminarraum 1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung\;\n\n
+ - 13:00 - 17:00 Uhr\n  Einführung in die Medien- und Filmwissenschaft SE
+ \, Parth\n  Seminarraum 1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung\;\n\n-
+  13:00 - 17:00 Uhr\n  Grundlagen filmischen Erzählens 01 SE\, Pretterhofe
+ r\n  Seminarraum 1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 1 Termin(e) (Grundlagen der Produktion 01 SU\, Kitzberger
   u Pichler)
 DTSTART:20270129T083000Z
 DTEND:20270129T110000Z
-DESCRIPTION:Übersicht der heutigen Uni-Termine:\n\n• 08:30 - 11:00: Gru
- ndlagen der Produktion 01 SU\, Kitzberger u Pichler (Ort: Seminarraum 1 (A
- W VZG24))\n  ↳ Info: fix\; Abhaltung\;\n
+DESCRIPTION:- 08:30 - 11:00 Uhr\n  Grundlagen der Produktion 01 SU\, Kitzb
+ erger u Pichler\n  Seminarraum 1 (AW VZG24)\n    ↳ Info: fix\; Abhaltung
+ \;\n
 END:VEVENT
 END:VCALENDAR
