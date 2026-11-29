@@ -5,7 +5,7 @@ import requests
 from icalendar import Calendar, Event
 
 # Die URL wird sicher aus den GitHub Secrets geladen
-ICS_URL = os.environ.get("https://online.mdw.ac.at/mdw_onlinej/ws/termin/ical?pStud=618F63759C329D65&pToken=4B54EF4A213C6C9DAB1E713A1F6710C48F05919466FA617DA941B83CBECD1645")
+ICS_URL = os.environ.get("UNI_ICS_URL")
 
 def download_and_process_ics(url):
     if not url:
