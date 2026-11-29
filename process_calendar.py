@@ -77,21 +77,24 @@ def download_and_process_ics(url):
         
         summary = f"Uni-Tag: {event_count} Termin(e) ({titles})"
         
-        # Notizen für den Tag zusammenbauen inklusive der Original-Notizen
-        desc_lines = ["Übersicht der heutigen Uni-Termine:\n"]
+# Notizen für den Tag zusammenbauen in deinem gewünschten Format
+        desc_lines = []
         for e in events:
-            time_str = f"{e['start']} - {e['end']}"
-            line = f"• {time_str}: {e['title']}"
-            if e['location']:
-                line += f" (Ort: {e['location']})"
-            desc_lines.append(line)
+            # Zeile 1: Uhrzeit mit "Uhr" dahinter
+            time_str = f"- {e['start']} - {e['end']} Uhr"
+            desc_lines.append(time_str)
             
+            # Zeile 2 & 3: Titel und Ort (jeweils mit Einrückung vorne)
+            desc_lines.append(f"  {e['title']}")
+            if e['location']:
+                desc_lines.append(f"  {e['location']}")
+            
+            # Zeile 4: Original-Info/Notiz (falls vorhanden)
             if e['description'].strip():
                 cleaned_desc = e['description'].strip()
-                desc_lines.append(f"  ↳ Info: {cleaned_desc}")
+                desc_lines.append(f"    ↳ Info: {cleaned_desc}")
             
-            desc_lines.append("")
-        
+            desc_lines.append("") # Leerzeile zwischen den Terminen        
         full_description = "\n".join(desc_lines)
         
         # Event mit exakter Start- und Endzeit des Tages erstellen
