@@ -118,8 +118,3 @@ def download_and_process_ics(url):
 
 if __name__ == "__main__":
     download_and_process_ics(ICS_URL)
-```[cite: 3]
-
-Kopiere diesen Code komplett in deine `process_calendar.py` auf GitHub, speichere ihn ab und starte den Workflow neu[cite: 3].
-
-<FollowUp label="Soll ich dir zeigen, wie du den Workflow auf GitHub neu startest?" query="Ja, zeige mir bitte, wie ich den Workflow auf GitHub manuell starte."/>
