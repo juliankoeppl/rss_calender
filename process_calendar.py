@@ -3,8 +3,10 @@ from collections import defaultdict
 import os
 import requests
 from icalendar import Calendar, Event
+import zoneinfo
 
 ICS_URL = os.environ.get("UNI_ICS_URL")
+LOCAL_TZ = zoneinfo.ZoneInfo("Europe/Vienna")
 
 def download_and_process_ics(url):
     if not url:
@@ -26,33 +28,38 @@ def download_and_process_ics(url):
                 continue
             
             start_dt = dtstart.dt
-            # Wir ignorieren rein ganztägige Einzeltermine im Original-Feed
             if not isinstance(start_dt, datetime):
                 continue
+            
+            # Zeitzone des Feeds in die lokale Wiener Zeit (inkl. Sommer-/Winterzeit) umwandeln
+            if start_dt.tzinfo is not None:
+                start_dt = start_dt.astimezone(LOCAL_TZ)
+            else:
+                # Falls der Feed keine Zeitzone mitliefert, interpretieren wir sie als lokal
+                start_dt = start_dt.replace(tzinfo=LOCAL_TZ)
                 
             event_date = start_dt.date()
-            
-            # 1 Stunde auf die Startzeit addieren, falls der Feed um 1 Std. versetzt ist
-            start_dt_fixed = start_dt + timedelta(hours=1)
-            start_time_str = start_dt_fixed.strftime("%H:%M")
+            start_time_str = start_dt.strftime("%H:%M")
             
             dtend = component.get('dtend')
             end_dt = dtend.dt if dtend else start_dt
             if not isinstance(end_dt, datetime):
                 end_dt = start_dt
                 
-            # Auch auf die Endzeit 1 Stunde addieren
-            end_dt_fixed = end_dt + timedelta(hours=1)
-            end_time_str = end_dt_fixed.strftime("%H:%M")
+            if end_dt.tzinfo is not None:
+                end_dt = end_dt.astimezone(LOCAL_TZ)
+            else:
+                end_dt = end_dt.replace(tzinfo=LOCAL_TZ)
+                
+            end_time_str = end_dt.strftime("%H:%M")
             
-            # Variablen sauber auslesen
             summary = str(component.get('summary', 'Kein Titel'))
             location = str(component.get('location', ''))
             description = str(component.get('description', ''))
             
             days_events[event_date].append({
-                'start_dt': start_dt_fixed,
-                'end_dt': end_dt_fixed,
+                'start_dt': start_dt,
+                'end_dt': end_dt,
                 'start': start_time_str,
                 'end': end_time_str,
                 'title': summary,
@@ -65,14 +72,11 @@ def download_and_process_ics(url):
     cal_out.add('version', '2.0')
     
     for ev_date, events in sorted(days_events.items()):
-        # Termine nach Startzeit sortieren
         events = sorted(events, key=lambda x: x['start_dt'])
         
-        # Frühester Start und spätester Endzeitpunkt des Tages
         day_start_dt = events[0]['start_dt']
         day_end_dt = max(e['end_dt'] for e in events)
         
-        # Falls Start- und Endzeit identisch sind, geben wir dem Block standardmäßig 1 Stunde Dauer
         if day_start_dt == day_end_dt:
             day_end_dt = day_start_dt + timedelta(hours=1)
         
@@ -83,28 +87,28 @@ def download_and_process_ics(url):
         
         summary = f"Uni-Tag: {event_count} Termin(e) ({titles})"
         
-        # Notizen für den Tag zusammenbauen in deinem gewünschten Format
         desc_lines = []
         for e in events:
-            # Zeile 1: Uhrzeit mit "Uhr" dahinter
+            # 1. Uhrzeit mit "Uhr" dahinter
             time_str = f"• {e['start']} - {e['end']} Uhr"
             desc_lines.append(time_str)
             
-            # Zeile 2 & 3: Titel und Ort
+            # 2. Titel
             desc_lines.append(e['title'])
+            
+            # 3. Ort
             if e['location']:
                 desc_lines.append(e['location'])
             
-            # Zeile 4: Original-Info/Notiz (falls vorhanden)
+            # 4. Info/Beschreibung
             if e['description'].strip():
                 cleaned_desc = e['description'].strip()
                 desc_lines.append(f"  ↳ Info: {cleaned_desc}")
             
-            desc_lines.append("") # Leerzeile zwischen den Terminen
+            desc_lines.append("")
             
         full_description = "\n".join(desc_lines)
         
-        # Event mit exakter Start- und Endzeit des Tages erstellen
         event = Event()
         event.add('summary', summary)
         event.add('dtstart', day_start_dt)
