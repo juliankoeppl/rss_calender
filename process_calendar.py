@@ -26,11 +26,12 @@ def download_and_process_ics(url):
                 continue
             
             start_dt = dtstart.dt
-            # Wir ignorieren rein ganztägige Einzeltermine im Original-Feed, falls es welche gibt
+            # Wir ignorieren rein ganztägige Einzeltermine im Original-Feed
             if not isinstance(start_dt, datetime):
                 continue
                 
-event_date = start_dt.date()
+            event_date = start_dt.date()
+            
             # 1 Stunde auf die Startzeit addieren, falls der Feed um 1 Std. versetzt ist
             start_dt_fixed = start_dt + timedelta(hours=1)
             start_time_str = start_dt_fixed.strftime("%H:%M")
@@ -42,10 +43,16 @@ event_date = start_dt.date()
                 
             # Auch auf die Endzeit 1 Stunde addieren
             end_dt_fixed = end_dt + timedelta(hours=1)
-            end_time_str = end_dt_fixed.strftime("%H:%M")            
+            end_time_str = end_dt_fixed.strftime("%H:%M")
+            
+            # Variablen sauber auslesen
+            summary = str(component.get('summary', 'Kein Titel'))
+            location = str(component.get('location', ''))
+            description = str(component.get('description', ''))
+            
             days_events[event_date].append({
-                'start_dt': start_dt,
-                'end_dt': end_dt,
+                'start_dt': start_dt_fixed,
+                'end_dt': end_dt_fixed,
                 'start': start_time_str,
                 'end': end_time_str,
                 'title': summary,
@@ -76,25 +83,27 @@ event_date = start_dt.date()
         
         summary = f"Uni-Tag: {event_count} Termin(e) ({titles})"
         
-# Notizen für den Tag zusammenbauen in deinem gewünschten Format
+        # Notizen für den Tag zusammenbauen in deinem gewünschten Format
         desc_lines = []
         for e in events:
             # Zeile 1: Uhrzeit mit "Uhr" dahinter
             time_str = f"• {e['start']} - {e['end']} Uhr"
             desc_lines.append(time_str)
             
-            # Zeile 2 & 3: Titel und Ort (jeweils mit Einrückung vorne)
-            desc_lines.append(f"{e['title']}")
+            # Zeile 2 & 3: Titel und Ort
+            desc_lines.append(e['title'])
             if e['location']:
-                desc_lines.append(f"{e['location']}")
+                desc_lines.append(e['location'])
             
             # Zeile 4: Original-Info/Notiz (falls vorhanden)
             if e['description'].strip():
                 cleaned_desc = e['description'].strip()
                 desc_lines.append(f"  ↳ Info: {cleaned_desc}")
             
-            desc_lines.append("") # Leerzeile zwischen den Terminen        
-        full_description = "\n".join(desc_lines)        
+            desc_lines.append("") # Leerzeile zwischen den Terminen
+            
+        full_description = "\n".join(desc_lines)
+        
         # Event mit exakter Start- und Endzeit des Tages erstellen
         event = Event()
         event.add('summary', summary)
@@ -109,3 +118,8 @@ event_date = start_dt.date()
 
 if __name__ == "__main__":
     download_and_process_ics(ICS_URL)
+```[cite: 3]
+
+Kopiere diesen Code komplett in deine `process_calendar.py` auf GitHub, speichere ihn ab und starte den Workflow neu[cite: 3].
+
+<FollowUp label="Soll ich dir zeigen, wie du den Workflow auf GitHub neu startest?" query="Ja, zeige mir bitte, wie ich den Workflow auf GitHub manuell starte."/>
