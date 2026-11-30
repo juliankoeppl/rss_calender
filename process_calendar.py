@@ -31,18 +31,18 @@ def download_and_process_ics(url):
                 continue
                 
             event_date = start_dt.date()
-            start_time_str = start_dt.strftime("%H:%M")
+            # 1 Stunde auf die Startzeit addieren, falls der Feed um 1 Std. versetzt ist
+            start_dt_fixed = start_dt + timedelta(hours=1)
+            start_time_str = start_dt_fixed.strftime("%H:%M")
             
             dtend = component.get('dtend')
             end_dt = dtend.dt if dtend else start_dt
             if not isinstance(end_dt, datetime):
-                end_dt = start_dt # Fallback
+                end_dt = start_dt
                 
-            end_time_str = end_dt.strftime("%H:%M")
-            
-            summary = str(component.get('summary', 'Kein Titel'))
-            location = str(component.get('location', ''))
-            description = str(component.get('description', ''))
+            # Auch auf die Endzeit 1 Stunde addieren
+            end_dt_fixed = end_dt + timedelta(hours=1)
+            end_time_str = end_dt_fixed.strftime("%H:%M")   
             
             days_events[event_date].append({
                 'start_dt': start_dt,
