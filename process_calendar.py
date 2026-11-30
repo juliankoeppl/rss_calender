@@ -30,7 +30,7 @@ def download_and_process_ics(url):
             if not isinstance(start_dt, datetime):
                 continue
                 
-            event_date = start_dt.date()
+event_date = start_dt.date()
             # 1 Stunde auf die Startzeit addieren, falls der Feed um 1 Std. versetzt ist
             start_dt_fixed = start_dt + timedelta(hours=1)
             start_time_str = start_dt_fixed.strftime("%H:%M")
@@ -42,8 +42,7 @@ def download_and_process_ics(url):
                 
             # Auch auf die Endzeit 1 Stunde addieren
             end_dt_fixed = end_dt + timedelta(hours=1)
-            end_time_str = end_dt_fixed.strftime("%H:%M")   
-            
+            end_time_str = end_dt_fixed.strftime("%H:%M")            
             days_events[event_date].append({
                 'start_dt': start_dt,
                 'end_dt': end_dt,
