@@ -31,12 +31,10 @@ def download_and_process_ics(url):
             if not isinstance(start_dt, datetime):
                 continue
             
-            # Zeitzone des Feeds in die lokale Wiener Zeit (inkl. Sommer-/Winterzeit) umwandeln
+            # Falls der Uni-Feed eine Zeitzone (z.B. UTC) mitliefert, in Wiener Zeit umrechnen
+            # und danach tzinfo entfernen (Floating Time), damit Apple Kalender nichts addiert
             if start_dt.tzinfo is not None:
-                start_dt = start_dt.astimezone(LOCAL_TZ)
-            else:
-                # Falls der Feed keine Zeitzone mitliefert, interpretieren wir sie als lokal
-                start_dt = start_dt.replace(tzinfo=LOCAL_TZ)
+                start_dt = start_dt.astimezone(LOCAL_TZ).replace(tzinfo=None)
                 
             event_date = start_dt.date()
             start_time_str = start_dt.strftime("%H:%M")
@@ -47,9 +45,7 @@ def download_and_process_ics(url):
                 end_dt = start_dt
                 
             if end_dt.tzinfo is not None:
-                end_dt = end_dt.astimezone(LOCAL_TZ)
-            else:
-                end_dt = end_dt.replace(tzinfo=LOCAL_TZ)
+                end_dt = end_dt.astimezone(LOCAL_TZ).replace(tzinfo=None)
                 
             end_time_str = end_dt.strftime("%H:%M")
             
@@ -89,22 +85,13 @@ def download_and_process_ics(url):
         
         desc_lines = []
         for e in events:
-            # 1. Uhrzeit mit "Uhr" dahinter
-            time_str = f"• {e['start']} - {e['end']} Uhr"
-            desc_lines.append(time_str)
-            
-            # 2. Titel
+            desc_lines.append(f"• {e['start']} - {e['end']} Uhr")
             desc_lines.append(e['title'])
-            
-            # 3. Ort
             if e['location']:
                 desc_lines.append(e['location'])
-            
-            # 4. Info/Beschreibung
             if e['description'].strip():
                 cleaned_desc = e['description'].strip()
                 desc_lines.append(f"  ↳ Info: {cleaned_desc}")
-            
             desc_lines.append("")
             
         full_description = "\n".join(desc_lines)
