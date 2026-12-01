@@ -737,9 +737,9 @@ SUMMARY:Uni-Tag: 2 Termin(e) (Praktische Filmdramaturgie 01 SU\, Meisl\, R
 DTSTART:20261216T100000
 DTEND:20261216T180000
 DESCRIPTION:• 10:00 - 13:30 Uhr\nPraktische Filmdramaturgie 01 SU\, Meis
- l\nSitzungszimmer (AW V0102)\n  ↳ Info: fix\; Abhaltung\;\n\n• 14:00 -
-  18:00 Uhr\nRegieseminar 01 SU\, Hitz\nKodak-Kino - Filmstudio (AW G0114)
- \n  ↳ Info: fix\; Abhaltung\;\n
+ l\nKodak-Kino - Filmstudio (AW G0114)\n  ↳ Info: fix\; Abhaltung\;\n\n
+ • 14:00 - 18:00 Uhr\nRegieseminar 01 SU\, Hitz\nKodak-Kino - Filmstudio 
+ (AW G0114)\n  ↳ Info: fix\; Abhaltung\;\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 2 Termin(e) (Grundlagen der Filmtongestaltung 01 SU\, Mos
