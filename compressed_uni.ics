@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Uni Kalender Komprimierer//DE
 BEGIN:VEVENT
-SUMMARY:Uni-Tag: 1 Termin(e) (Schulproduktion 01 KK\, Macher)
-DTSTART:20261002T140000
-DTEND:20261002T150000
-DESCRIPTION:• 14:00 - 15:00 Uhr\nSchulproduktion 01 KK\, Macher\nKleines
-  Studio - Filmstudio (AW GEG09)\n  ↳ Info: fix\; Abhaltung\; Info über 
- Termine im Semester\n
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Bildgestaltung 01 KG\, Benesch\, Cinematogra
  phy (BA)\, Semes...)
 DTSTART:20261005T090000
