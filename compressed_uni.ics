@@ -2,17 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Uni Kalender Komprimierer//DE
 BEGIN:VEVENT
-SUMMARY:Uni-Tag: 3 Termin(e) (O-Ton 01 KK\, Franck\, Schulproduktion 01 KK
- \, Macher)
-DTSTART:20261002T090000
+SUMMARY:Uni-Tag: 1 Termin(e) (Schulproduktion 01 KK\, Macher)
+DTSTART:20261002T140000
 DTEND:20261002T150000
-DESCRIPTION:• 09:00 - 12:00 Uhr\nO-Ton 01 KK\, Franck\nKleines Studio - 
- Filmstudio (AW GEG09)\n  ↳ Info: fix\; Abhaltung\;\n\n• 13:00 - 14:00 
- Uhr\nSchulproduktion 01 KK\, Macher\nKleines Studio - Filmstudio (AW GEG09
- )\n  ↳ Info: fix\; Abhaltung\; gemeinsame Aufgabenstelltung mit Regie/Ci
- nematography/Montage/Ton/Buch/Produktion\n\n• 14:00 - 15:00 Uhr\nSchulpr
- oduktion 01 KK\, Macher\nKleines Studio - Filmstudio (AW GEG09)\n  ↳ Inf
- o: fix\; Abhaltung\; Info über Termine im Semester\n
+DESCRIPTION:• 14:00 - 15:00 Uhr\nSchulproduktion 01 KK\, Macher\nKleines
+  Studio - Filmstudio (AW GEG09)\n  ↳ Info: fix\; Abhaltung\; Info über 
+ Termine im Semester\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Uni-Tag: 3 Termin(e) (Bildgestaltung 01 KG\, Benesch\, Cinematogra
